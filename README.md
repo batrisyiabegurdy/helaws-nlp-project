@@ -57,8 +57,6 @@ Three files are too large for the repository. Download them from the [Releases p
 
 The first code cell installs the required libraries. A dependency warning about `datasets` may appear and can be ignored.
 
-Never write the token inside a notebook or upload the token to GitHub.
-
 ## How to run
 
 ### 04_LLM_RAG.ipynb
