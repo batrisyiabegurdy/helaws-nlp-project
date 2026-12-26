@@ -1,0 +1,6 @@
+﻿mark,automatic score,correlation with Claude
+Correctness,Token F1,0.10447335488963103
+Correctness,Token recall,0.26365115755922636
+Correctness,ROUGE-L F1,0.14027736856406756
+Correctness,Semantic similarity,-0.011098400802217174
+Faithfulness,Support score (NLI),0.41920911733517635

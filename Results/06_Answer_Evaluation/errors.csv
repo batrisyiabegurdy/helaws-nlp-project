@@ -1,0 +1,8 @@
+﻿error,qwen,sealion
+Missed refusal,5,5
+Evidence not retrieved,9,9
+Wrong refusal,0,0
+Wrong citation,1,0
+Incomplete citation,1,1
+Extra citation,16,12
+No citation error,68,73
