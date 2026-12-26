@@ -1,0 +1,17 @@
+candidate_id,law_id,language,section,heading,review_seed,review_scope,finding,current_law_verified
+my-act-686-en::s29::41614,my-act-686-en,en,29,Notice of seizure,20261222,full extracted section plus adjacent source text,NO_OBVIOUS_BOUNDARY_OR_LAYOUT_DEFECT_IN_REVIEW,False
+my-act-416-en::s3::2936,my-act-416-en,en,3,Barrier may be erected,20261222,full extracted section plus adjacent source text,NO_OBVIOUS_BOUNDARY_OR_LAYOUT_DEFECT_IN_REVIEW,False
+my-act-243-en::s53::69179,my-act-243-en,en,53,Declaration of pilotage district,20261222,full extracted section plus adjacent source text,NO_OBVIOUS_BOUNDARY_OR_LAYOUT_DEFECT_IN_REVIEW,False
+my-act-700-en::s35::40670,my-act-700-en,en,35,Public and closed hearings,20261222,full extracted section plus adjacent source text,NO_OBVIOUS_BOUNDARY_OR_LAYOUT_DEFECT_IN_REVIEW,False
+my-act-474-en::s18::26839,my-act-474-en,en,18,Committees,20261222,full extracted section plus adjacent source text,NO_OBVIOUS_BOUNDARY_OR_LAYOUT_DEFECT_IN_REVIEW,False
+my-act-674-en::s28::34946,my-act-674-en,en,28,Incident reporting,20261222,full extracted section plus adjacent source text,NO_OBVIOUS_BOUNDARY_OR_LAYOUT_DEFECT_IN_REVIEW,False
+my-act-704-en::s21::72505,my-act-704-en,en,21,Exemptions and indemnifications of trustee from liability,20261222,full extracted section plus adjacent source text,NO_OBVIOUS_BOUNDARY_OR_LAYOUT_DEFECT_IN_REVIEW,False
+my-act-710-en::s60::102905,my-act-710-en,en,60,Exemption,20261222,full extracted section plus adjacent source text,NO_OBVIOUS_BOUNDARY_OR_LAYOUT_DEFECT_IN_REVIEW,False
+my-act-758-ms::s106::203595,my-act-758-ms,ms,106,Pembayaran balik perbelanjaan Bank,20261222,full extracted section plus adjacent source text,NO_OBVIOUS_BOUNDARY_OR_LAYOUT_DEFECT_IN_REVIEW,False
+my-act-535-ms::s21::30903,my-act-535-ms,ms,21,Kumpulan Wang Rizab,20261222,full extracted section plus adjacent source text,NO_OBVIOUS_BOUNDARY_OR_LAYOUT_DEFECT_IN_REVIEW,False
+my-act-288-ms::s10a::15568,my-act-288-ms,ms,10a,Penalti kerana kesalahan di bawah perenggan 14(d),20261222,full extracted section plus adjacent source text,NO_OBVIOUS_BOUNDARY_OR_LAYOUT_DEFECT_IN_REVIEW,False
+my-act-774-ms::s14::16308,my-act-774-ms,ms,14,Pendaftar,20261222,full extracted section plus adjacent source text,NO_OBVIOUS_BOUNDARY_OR_LAYOUT_DEFECT_IN_REVIEW,False
+my-act-56-ms::s119::182474,my-act-56-ms,ms,119,Saksi bisu,20261222,full extracted section plus adjacent source text,NO_OBVIOUS_BOUNDARY_OR_LAYOUT_DEFECT_IN_REVIEW,False
+my-act-748-ms::s42::35704,my-act-748-ms,ms,42,Pelantikan pegawai yang ditugaskan,20261222,full extracted section plus adjacent source text,NO_OBVIOUS_BOUNDARY_OR_LAYOUT_DEFECT_IN_REVIEW,False
+my-act-776-ms::s19::18514,my-act-776-ms,ms,19,Perintah eksekutif Majlis,20261222,full extracted section plus adjacent source text,NO_OBVIOUS_BOUNDARY_OR_LAYOUT_DEFECT_IN_REVIEW,False
+my-act-81-ms::s22::44708,my-act-81-ms,ms,22,Tanggungjawab pemegang pajak gadai berkenaan dengan sandaran,20261222,full extracted section plus adjacent source text,NO_OBVIOUS_BOUNDARY_OR_LAYOUT_DEFECT_IN_REVIEW,False

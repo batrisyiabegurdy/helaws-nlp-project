@@ -1,0 +1,37 @@
+{
+  "dataset": "endomorphosis/ipfs_malaysia_laws",
+  "revision": "fdbc45d753b5936097c27e07bf2803f866a58795",
+  "execution_utc": "2026-12-22T04:18:04.477931+00:00",
+  "raw_law_records": 1501,
+  "raw_article_records": 131422,
+  "distinct_legal_identifiers": 829,
+  "law_records_ordered_match": 955,
+  "law_records_with_candidates": 944,
+  "distinct_identifiers_with_candidates": 555,
+  "reconstructed_section_intervals": 36366,
+  "technical_candidates_not_approved": 23527,
+  "held_section_intervals": 12839,
+  "held_documents": 546,
+  "header_removal_operations": 18989,
+  "region_counts": {
+    "HELD_DOCUMENT": 546,
+    "FRONT_MATTER": 955,
+    "TECHNICAL_CANDIDATE": 23527,
+    "SCHEDULE_OR_OTHER_TAIL": 457,
+    "AMENDMENT_END_MATTER": 863,
+    "SECTION_REVIEW": 12839
+  },
+  "approved_index_records": 0,
+  "approved_current_law_records": 0,
+  "article_record_fingerprint": "596775e3101034a37fad21d47a03534d6343f4507d249a578a092e793365ee19",
+  "source_partition_checks": "passed",
+  "synthetic_tests": "passed",
+  "packages": {
+    "datasets": "5.0.1",
+    "pandas": "2.2.3",
+    "pyarrow": "23.0.1",
+    "python-docx": "1.2.0"
+  },
+  "python": "3.13.18",
+  "scope": "TECHNICAL_FEASIBILITY_ONLY"
+}

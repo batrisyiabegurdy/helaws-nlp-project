@@ -1,0 +1,40 @@
+Packaging-stage verification: both portable scripts executed successfully on the supplied index and exported rankings. No BGE-M3 inference was rerun.
+
+{
+  "zip_crc": "PASS",
+  "manifest_matches_review": true,
+  "sections": 22846,
+  "section_hashes_passed": 22846,
+  "corpus_fingerprint": "0e8c11d47b35cf2d884db49699fe40dd28adb69f465ab93d1e43dd26a01b94ef",
+  "chunks": 23022,
+  "mapping_text_metadata_passed": 23022,
+  "section_character_coverage_passed": 22846,
+  "split_sections": 162,
+  "review_rows_matched": 60,
+  "index_type_header": "IxFI",
+  "vector_count": 23022,
+  "dimensions": 1024,
+  "finite_vectors": 23022,
+  "norm_min": 0.9999998807907104,
+  "norm_max": 1.0000001192092896,
+  "self_search_top_score_ties_allowed": 100,
+  "self_search_count": 100,
+  "self_search_exact_argmax_count": 100,
+  "current_law_eligible": 0,
+  "limitations": "Raw FAISS flat-index format inspected via NumPy; FAISS library and BGE-M3 model not available locally. Text-to-vector semantic alignment and natural-language ranking not independently rerun."
+}
+
+Explicit absence checks passed: 20
+AUDIT PASS 1000 100 100 80
+             group  n  reciprocal_rank  mrr_at_10  hit_at_1  recall_at_1  precision_at_1  all_gold_at_1  hit_at_3  recall_at_3  precision_at_3  all_gold_at_3  hit_at_5  recall_at_5  precision_at_5  all_gold_at_5  hit_at_10  recall_at_10  precision_at_10  all_gold_at_10
+    all_answerable 80         0.851717   0.850972  0.775000     0.700000        0.775000       0.625000  0.925000     0.868750        0.341667       0.812500  0.937500     0.912500        0.220000       0.887500      0.975       0.95625          0.11625          0.9375
+       language:en 40         0.896920   0.895833  0.825000     0.737500        0.825000       0.650000  0.975000     0.937500        0.375000       0.900000  0.975000     0.962500        0.235000       0.950000      0.975       0.96250          0.11750          0.9500
+       language:ms 40         0.806514   0.806111  0.725000     0.662500        0.725000       0.600000  0.875000     0.800000        0.308333       0.725000  0.900000     0.862500        0.205000       0.825000      0.975       0.95000          0.11500          0.9250
+      type:factual 30         0.854444   0.854444  0.766667     0.766667        0.766667       0.766667  0.933333     0.933333        0.311111       0.933333  0.966667     0.966667        0.193333       0.966667      1.000       1.00000          0.10000          1.0000
+type:multi_section 20         0.727980   0.725000  0.600000     0.300000        0.600000       0.000000  0.850000     0.625000        0.416667       0.400000  0.850000     0.750000        0.300000       0.650000      0.900       0.82500          0.16500          0.7500
+     type:scenario 30         0.931481   0.931481  0.900000     0.900000        0.900000       0.900000  0.966667     0.966667        0.322222       0.966667  0.966667     0.966667        0.193333       0.966667      1.000       1.00000          0.10000          1.0000
+errors 9
+latency mean      877.556756
+median    623.958000
+dtype: float64
+run vs custom content equal; old review metadata retained in source archive

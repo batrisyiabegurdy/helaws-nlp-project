@@ -1,0 +1,20 @@
+configuration,check,status,flagged_rows,total_rows,percent,interpretation
+laws,blank_text,computed,0,1501,0.0,Missing or blank passage/document.
+laws,exact_text_repeat,computed,41,1501,2.7315,"Identical text; may be legitimate repeated legal wording. Review, do not delete automatically."
+laws,blank_id,computed,0,1501,0.0,Missing record identifier.
+laws,repeat_id,computed,0,1501,0.0,Repeated record ID; inspect version and language.
+laws,unexpected_source_host,computed,0,1501,0.0,Missing or unexpected source URL host; does not verify URL availability.
+laws,missing_or_invalid_date,computed,0,1501,0.0,Version date absent or unparseable; not a currency check.
+laws,unexpected_language,computed,0,1501,0.0,Missing or unexpected language tag.
+laws,repeated_act_language,computed,0,1501,0.0,Multiple versions or duplicate records may share an Act-language pair.
+laws,blank_act_identifier,computed,0,1501,0.0,Missing official identifier.
+laws,zero_extracted_articles,computed,141,1501,9.3937,May indicate repeal notice or section extraction failure.
+laws,invalid_article_count,computed,0,1501,0.0,Missing or invalid article count.
+laws,title_not_in_opening,computed,97,1501,6.4624,"Heuristic only: formatting, translation or alternate titles can cause false positives."
+articles,blank_text,computed,0,131422,0.0,Missing or blank passage/document.
+articles,exact_text_repeat,computed,4902,131422,3.73,"Identical text; may be legitimate repeated legal wording. Review, do not delete automatically."
+articles,blank_id,computed,0,131422,0.0,Missing record identifier.
+articles,repeat_id,computed,16864,131422,12.8319,Repeated record ID; inspect version and language.
+articles,unexpected_source_host,computed,0,131422,0.0,Missing or unexpected source URL host; does not verify URL availability.
+articles,unmatched_parent,computed,0,131422,0.0,Parent mapping inferred from law_id; confirm schema semantics.
+laws,article_count_mismatch,computed,0,1501,0.0,Recorded vs extracted count differs under inferred parent mapping.

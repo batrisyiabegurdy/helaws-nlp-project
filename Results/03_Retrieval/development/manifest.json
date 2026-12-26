@@ -1,0 +1,27 @@
+{
+  "scope": "VERSIONED_DOCUMENT_QA_RESEARCH_ONLY",
+  "dataset_revision": "fdbc45d753b5936097c27e07bf2803f866a58795",
+  "corpus_fingerprint": "0e8c11d47b35cf2d884db49699fe40dd28adb69f465ab93d1e43dd26a01b94ef",
+  "model": "BAAI/bge-m3",
+  "model_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "sections": 22846,
+  "distinct_identifiers": 553,
+  "chunks": 23022,
+  "sections_split": 162,
+  "token_budget": 1024,
+  "max_input_tokens": 1023,
+  "device": "Tesla T4",
+  "embedding_seconds": 1081.706401271,
+  "index": "IndexFlatIP, normalized float32",
+  "query_count": 12,
+  "current_law_approved": 0,
+  "public_index_approved": 0,
+  "packages": {
+    "sentence-transformers": "5.7.0",
+    "faiss-cpu": "1.16.1",
+    "numpy": "2.4.6",
+    "torch": "2.14.1+cu130",
+    "pandas": "2.2.3"
+  },
+  "python": "3.13.18"
+}

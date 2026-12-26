@@ -1,0 +1,10 @@
+,dtype
+law_id,object
+id,object
+title,object
+text,object
+source_url,object
+document_number,object
+article_number,object
+record_type,object
+metadata_json,object

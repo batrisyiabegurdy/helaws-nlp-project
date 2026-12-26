@@ -1,0 +1,14 @@
+parse_status,law_records
+ORDERED_MATCH,955
+NO_UNIQUE_ORDERED_TOC_BODY_MATCH,295
+"PRIOR_LAW_FLAGS:zero_articles,repeal_signal",102
+PRIOR_LAW_FLAGS:title_opening_flag,67
+PRIOR_LAW_FLAGS:duplicate_law_text,15
+NO_UNIQUE_TOC_ANCHOR,13
+PRIOR_LAW_FLAGS:zero_articles,12
+"PRIOR_LAW_FLAGS:title_opening_flag,duplicate_law_text",11
+"PRIOR_LAW_FLAGS:zero_articles,title_opening_flag,repeal_signal",9
+"PRIOR_LAW_FLAGS:zero_articles,repeal_signal,duplicate_law_text",8
+"PRIOR_LAW_FLAGS:zero_articles,title_opening_flag,repeal_signal,duplicate_law_text",7
+PRIOR_LAW_FLAGS:repeal_signal,4
+"PRIOR_LAW_FLAGS:zero_articles,title_opening_flag",3

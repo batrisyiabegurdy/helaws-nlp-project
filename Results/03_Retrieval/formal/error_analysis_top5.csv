@@ -1,0 +1,10 @@
+question_id,language,type,question,expected_act,expected_sections,top1_act,top1_section,first_gold_rank_reported,gold_count,gold_in_top5,gold_in_top10,error_category
+P005-MS,ms,factual,Kelulusan bertulis terlebih dahulu daripada siapa diperlukan untuk memindah milik lesen pengurusan sisa pepejal?,Act 672,22,Act 672,68,10,1,0,1,no_gold_top5
+P028-MS,ms,scenario,Kontraktor dimaklumkan keputusan Lembaga membatalkan pendaftarannya. Bagaimana dan bila orang yang terkilan boleh merayu?,Act 520,25,Act 705,123,9,1,0,1,no_gold_top5
+P031-MS,ms,multi_section,"Bagi barang yang ditawarkan kepada pengguna, apakah kehendak berasingan mengenai standard keselamatan yang ditentukan dan keselamatan yang munasabah?",Act 599,20;21,Act 599,19,3,2,1,2,partial_gold_top5
+P032-EN,en,multi_section,"During a trade descriptions investigation, what access must a person allow when directed, and what must the Assistant Controller provide after seizure at occupied premises?",Act 730,34;46,Act 730,46,1,2,1,1,partial_gold_top5
+P032-MS,ms,multi_section,"Dalam siasatan perihal dagangan, apakah akses yang mesti dibenarkan apabila diarahkan dan apakah yang perlu diberikan Penolong Pengawal selepas penyitaan di premis berpenghuni?",Act 730,34;46,Act 836,50,6,2,0,2,no_gold_top5
+P034-MS,ms,multi_section,Bagaimanakah Akta Keterangan membezakan pembuktian fakta secara lisan daripada pembuktian kandungan dokumen?,Act 56,59;61,Act 56,59,1,2,1,1,partial_gold_top5
+P037-EN,en,multi_section,"Whose consent is needed to institute a MACC Act prosecution if not brought by that person, and in which court must it begin?",Act 694,58;59,Act 225,29,23,2,0,0,no_gold_top5
+P037-MS,ms,multi_section,"Keizinan siapakah diperlukan untuk memulakan pendakwaan di bawah Akta SPRM jika bukan oleh orang itu sendiri, dan di mahkamah mana ia bermula?",Act 694,58;59,Act 776,41,62,2,0,0,no_gold_top5
+P039-MS,ms,multi_section,"Di bawah Akta Sistem Insurans Pekerjaan, berapa kerap caruman perlu dibayar dan kepada siapa tuntutan berserta keterangan sokongan dikemukakan?",Act 800,27;20,Act 800,18,2,2,1,1,partial_gold_top5

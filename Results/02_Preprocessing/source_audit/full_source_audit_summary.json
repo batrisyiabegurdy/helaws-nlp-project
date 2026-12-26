@@ -1,0 +1,30 @@
+{
+  "snapshot_reconstructed": true,
+  "snapshot_canonical_sha256": "410a30366911e42eb92462f04575ca7e78a24caa69ef8a000ec52a66d96b3ae2",
+  "dataset_revision": "fdbc45d753b5936097c27e07bf2803f866a58795",
+  "original_articles_lineage_reconciled": 131422,
+  "document_partitions_checked": 1501,
+  "candidate_replay_passed": 23527,
+  "stage08_snapshot_rows_checked": 23191,
+  "full_parent_documents_reacquired_and_rehashed": 1501,
+  "regions_compared_directly_to_full_parents": 39187,
+  "full_parent_documents_not_available_locally": 0,
+  "pilot_passages_source_checked": 24,
+  "new_note_label_flags": 284,
+  "new_amendment_marker_flags": 93,
+  "new_trailing_heading_flags": 12,
+  "unique_new_flags": 300,
+  "unflagged_after_new_screen": 22891,
+  "coverage_status_counts": {
+    "PARTIAL_PARSED_MARKERS": 916,
+    "ALL_PARSED_MARKERS_RETAINED": 23,
+    "PILOT_12_SECTIONS": 2
+  },
+  "current_law_approved": 0,
+  "release_gate": "HOLD",
+  "review_sample_count": 80,
+  "flagged_review_count": 300,
+  "source_integrity_gate": "PASS",
+  "semantic_review_gate": "PENDING",
+  "legal_verification_gate": "PENDING"
+}

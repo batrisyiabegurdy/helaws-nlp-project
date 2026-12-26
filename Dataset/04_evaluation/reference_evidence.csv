@@ -1,0 +1,2403 @@
+question_id,section_id,act,section,language,document_version,source_url,text_sha256,reference_text,chunk_ids,verification,coverage,source_start,source_end,source_span_sha256,original_source_span
+P001-EN,my-act-599-en::s24q::112987,Act 599,24q,en,2021-11-01,https://lom.agc.gov.my/act-detail.php?act=599&lang=BI&date=01-11-2021,50df0dec6645a9814b240e2ca38a86b4a434eba13f131891c7fe88a03172060c,"                 Ownership in purchased goods under credit sale agreement
+
+                 24q. Upon the signing of a credit sale agreement, the ownership
+                 in the purchased goods shall pass to the purchaser.
+
+
+","[""my-act-599-en::s24q::112987::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,112987,113214,50df0dec6645a9814b240e2ca38a86b4a434eba13f131891c7fe88a03172060c,"                 Ownership in purchased goods under credit sale agreement
+
+                 24q. Upon the signing of a credit sale agreement, the ownership
+                 in the purchased goods shall pass to the purchaser.
+
+
+"
+P001-MS,my-act-599-ms::s24q::123482,Act 599,24q,ms,2021-11-01,https://lom.agc.gov.my/act-detail.php?act=599&lang=BM&date=01-11-2021,8915a49cb721309e9d6e466de447f50981505847c1b2a5d48d7a10eba7f9ac92,"                 Pemunyaan barang yang dibeli di bawah perjanjian jualan
+                 kredit
+
+                 24q. Apabila perjanjian jualan kredit ditandatangani, pemunyaan
+                 barang yang dibeli hendaklah berpindah kepada pembeli.
+
+
+","[""my-act-599-ms::s24q::123482::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,123482,123735,8915a49cb721309e9d6e466de447f50981505847c1b2a5d48d7a10eba7f9ac92,"                 Pemunyaan barang yang dibeli di bawah perjanjian jualan
+                 kredit
+
+                 24q. Apabila perjanjian jualan kredit ditandatangani, pemunyaan
+                 barang yang dibeli hendaklah berpindah kepada pembeli.
+
+
+"
+P002-EN,my-act-730-en::s57::67403,Act 730,57,en,2022-01-11,https://lom.agc.gov.my/act-detail.php?act=730&lang=BI&date=11-01-2022,46644bb6b410ae4673debe8a2af79d77c995e83dbac05553ef117a19a6144b20,"Contract unaffected by contravention
+
+57. A contract for the supply of any goods shall not be void or
+unenforceable by reason only of a contravention of any provision of this
+Act.
+
+
+
+","[""my-act-730-en::s57::67403::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,67403,67658,d92345a5223b5cf12e1e3ac948afebd84f6a9d41533dfc1d454749ef5406ccf8,"Contract unaffected by contravention
+
+57. A contract for the supply of any goods shall not be void or
+unenforceable by reason only of a contravention of any provision of this
+Act.
+48                       Laws of Malaysia                        ACT 730
+
+"
+P002-MS,my-act-730-ms::s57::76428,Act 730,57,ms,2022-01-11,https://lom.agc.gov.my/act-detail.php?act=730&lang=BM&date=11-01-2022,992ff453bb8664e54cab6d0cc7c559231c5c7546e8643fdd52bf7886ba9ced9f,"Kontrak tidak tersentuh oleh pelanggaran
+
+57. Sesuatu kontrak bagi membekal apa-apa barang tidak boleh
+menjadi terbatal atau tidak boleh dikuatkuasakan semata-mata oleh
+sebab sesuatu pelanggaran mana-mana peruntukan Akta ini.
+
+
+","[""my-act-730-ms::s57::76428::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,76428,76656,992ff453bb8664e54cab6d0cc7c559231c5c7546e8643fdd52bf7886ba9ced9f,"Kontrak tidak tersentuh oleh pelanggaran
+
+57. Sesuatu kontrak bagi membekal apa-apa barang tidak boleh
+menjadi terbatal atau tidak boleh dikuatkuasakan semata-mata oleh
+sebab sesuatu pelanggaran mana-mana peruntukan Akta ini.
+
+
+"
+P003-EN,my-act-171-en::s20::37707,Act 171,20,en,2012-12-01,https://lom.agc.gov.my/act-detail.php?act=171&lang=BI&date=01-12-2012,ef00e1559d38ca0a09ca7e4d5532ad288dc8244e16f0f0a1ba37000efa618441,"Ordinary meetings
+
+20. Every local authority shall hold an ordinary meeting for the
+despatch of business on such days and at such hours as it may from
+time to time appoint but not less than once in every month.
+
+
+
+","[""my-act-171-en::s20::37707::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,37707,37989,238c893b542cf159db7ababd5c8fc79f6911a08166737fb0a62c4255b6da7d8f,"Ordinary meetings
+
+20. Every local authority shall hold an ordinary meeting for the
+despatch of business on such days and at such hours as it may from
+time to time appoint but not less than once in every month.
+26                      Laws of Malaysia                     ACT 171
+
+"
+P003-MS,my-act-171-ms::s20::43891,Act 171,20,ms,2012-12-01,https://lom.agc.gov.my/act-detail.php?act=171&lang=BM&date=01-12-2012,7f490c1cf11af046479d50c4f655a015e3c2ab3feb5735bb38efb70e983de26f,"Mesyuarat biasa
+
+20. Tiap-tiap pihak berkuasa tempatan hendaklah mengadakan suatu
+mesyuarat biasa bagi menjalankan urusannya pada hari dan waktu
+yang ditetapkan olehnya dari semasa ke semasa, tetapi tidak kurang
+daripada sekali sebulan.
+
+
+","[""my-act-171-ms::s20::43891::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,43891,44130,7f490c1cf11af046479d50c4f655a015e3c2ab3feb5735bb38efb70e983de26f,"Mesyuarat biasa
+
+20. Tiap-tiap pihak berkuasa tempatan hendaklah mengadakan suatu
+mesyuarat biasa bagi menjalankan urusannya pada hari dan waktu
+yang ditetapkan olehnya dari semasa ke semasa, tetapi tidak kurang
+daripada sekali sebulan.
+
+
+"
+P004-EN,my-act-56-en::s31::58332,Act 56,31,en,2017-11-01,https://lom.agc.gov.my/act-detail.php?act=56&lang=BI&date=01-11-2017,c61d1fcb54898beb1543fd94bd2726786c34b89647113883d69444e9315ced17,"Admissions not conclusive proof but may estop
+
+31. Admissions are not conclusive proof of the matters admitted,
+but they may operate as estoppels under the provisions hereinafter
+contained.
+
+
+","[""my-act-56-en::s31::58332::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,58332,58524,c61d1fcb54898beb1543fd94bd2726786c34b89647113883d69444e9315ced17,"Admissions not conclusive proof but may estop
+
+31. Admissions are not conclusive proof of the matters admitted,
+but they may operate as estoppels under the provisions hereinafter
+contained.
+
+
+"
+P004-MS,my-act-56-ms::s31::68153,Act 56,31,ms,2017-11-01,https://lom.agc.gov.my/act-detail.php?act=56&lang=BM&date=01-11-2017,9ca57622666f3917c468ba7fd116c188416bf53a7b2e9f3f5b93184453243c0e,"Pengakuan tidak menjadi bukti konklusif tetapi boleh mengestop
+
+31. Pengakuan bukanlah bukti konklusif mengenai perkara yang
+diakui, tetapi pengakuan boleh berkuat kuasa sebagai estopel
+di bawah peruntukan yang terkandung kemudian daripada ini.
+
+
+
+","[""my-act-56-ms::s31::68153::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,68153,68469,194d4467c3a32f1849f735988a355b3f67ce378c5fccc7be82c67a7a6c71a7d2,"Pengakuan tidak menjadi bukti konklusif tetapi boleh mengestop
+
+31. Pengakuan bukanlah bukti konklusif mengenai perkara yang
+diakui, tetapi pengakuan boleh berkuat kuasa sebagai estopel
+di bawah peruntukan yang terkandung kemudian daripada ini.
+                             Keterangan                           37
+
+"
+P005-EN,my-act-672-en::s22::44024,Act 672,22,en,2017-11-01,https://lom.agc.gov.my/act-detail.php?act=672&lang=BI&date=01-11-2017,3e72883a3c1f9f44280ced97d989f981e4afdf984a8bc5e231180dee220c5638,"Transfer of licence
+
+22. (1) The grant of a licence under section 19 shall be personal
+to the licensee and the licence shall not be assigned, sub-licensed
+or transferred to any other person except with the prior written
+approval of the Director General.
+
+   (2) A licensee who assigns, sub-licenses or transfers his licence
+to any other person without the prior written approval of the
+Director General commits an offence and shall, on conviction, be
+liable to a fine not less than twenty-five thousand ringgit and not
+exceeding fifty thousand ringgit or to imprisonment for a term
+not exceeding two years or to both.
+
+
+","[""my-act-672-en::s22::44024::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,44024,44644,3e72883a3c1f9f44280ced97d989f981e4afdf984a8bc5e231180dee220c5638,"Transfer of licence
+
+22. (1) The grant of a licence under section 19 shall be personal
+to the licensee and the licence shall not be assigned, sub-licensed
+or transferred to any other person except with the prior written
+approval of the Director General.
+
+   (2) A licensee who assigns, sub-licenses or transfers his licence
+to any other person without the prior written approval of the
+Director General commits an offence and shall, on conviction, be
+liable to a fine not less than twenty-five thousand ringgit and not
+exceeding fifty thousand ringgit or to imprisonment for a term
+not exceeding two years or to both.
+
+
+"
+P005-MS,my-act-672-ms::s22::47333,Act 672,22,ms,2017-11-01,https://lom.agc.gov.my/act-detail.php?act=672&lang=BM&date=01-11-2017,5d4c906ae1d2262a44f6e12322f230f05f06a76f1780cabb3e9877a9fcf4c1bf,"Pemindahmilikan lesen
+
+22. (1) Pemberian suatu lesen di bawah seksyen 19 hendaklah
+bersifat peribadi bagi pemegang lesen dan lesen itu tidak boleh
+diserahhakkan, disublesenkan atau dipindahmilikkan kepada
+mana-mana orang lain kecuali dengan kelulusan bertulis terlebih
+dahulu daripada Ketua Pengarah.
+
+   (2) Pemegang lesen yang menyerahhakkan, mensublesenkan
+atau memindahmilikkan lesennya kepada mana-mana orang lain
+tanpa kelulusan bertulis terlebih dahulu daripada Ketua Pengarah
+melakukan suatu kesalahan dan boleh, apabila disabitkan, didenda
+tidak kurang daripada dua puluh lima ribu ringgit dan tidak
+melebihi lima puluh ribu ringgit atau dipenjarakan selama tempoh
+tidak melebihi dua tahun atau kedua-duanya.
+
+
+","[""my-act-672-ms::s22::47333::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,47333,48053,5d4c906ae1d2262a44f6e12322f230f05f06a76f1780cabb3e9877a9fcf4c1bf,"Pemindahmilikan lesen
+
+22. (1) Pemberian suatu lesen di bawah seksyen 19 hendaklah
+bersifat peribadi bagi pemegang lesen dan lesen itu tidak boleh
+diserahhakkan, disublesenkan atau dipindahmilikkan kepada
+mana-mana orang lain kecuali dengan kelulusan bertulis terlebih
+dahulu daripada Ketua Pengarah.
+
+   (2) Pemegang lesen yang menyerahhakkan, mensublesenkan
+atau memindahmilikkan lesennya kepada mana-mana orang lain
+tanpa kelulusan bertulis terlebih dahulu daripada Ketua Pengarah
+melakukan suatu kesalahan dan boleh, apabila disabitkan, didenda
+tidak kurang daripada dua puluh lima ribu ringgit dan tidak
+melebihi lima puluh ribu ringgit atau dipenjarakan selama tempoh
+tidak melebihi dua tahun atau kedua-duanya.
+
+
+"
+P006-EN,my-act-645-en::s16::30846,Act 645,16,en,2006-06-01,https://lom.agc.gov.my/act-detail.php?act=645&lang=BI&date=01-06-2006,6bb70f094e50db7fd2a1963b0b1895eac456d6b787440cf00ec4e1d4eab1e763,"Meetings of Council
+
+16. (1) The Council shall meet as often as may be necessary in
+a year for the performance of its functions.
+
+
+  (2) The Chairman shall preside at all meetings of the
+Council.
+
+  (3) A meeting of the Council shall be convened by the Chairman
+by notice in writing to the other members and the meeting shall
+be held at the time and place specified in the notice.
+
+  (4) The quorum of the Council shall be five.
+
+  (5) The decision of the Council shall be by majority votes, and
+where there is an equality of votes, the Chairman shall have the
+casting vote.
+
+","[""my-act-645-en::s16::30846::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,30846,31491,4dff2496858c6bc55c44307e6cd6efea8abed16d0acac9deb2ec7c23885a3cd1,"Meetings of Council
+
+16. (1) The Council shall meet as often as may be necessary in
+a year for the performance of its functions.
+                         National Heritage                         23
+  (2) The Chairman shall preside at all meetings of the
+Council.
+
+  (3) A meeting of the Council shall be convened by the Chairman
+by notice in writing to the other members and the meeting shall
+be held at the time and place specified in the notice.
+
+  (4) The quorum of the Council shall be five.
+
+  (5) The decision of the Council shall be by majority votes, and
+where there is an equality of votes, the Chairman shall have the
+casting vote.
+
+"
+P006-MS,my-act-645-ms::s16::33671,Act 645,16,ms,2006-06-01,https://lom.agc.gov.my/act-detail.php?act=645&lang=BM&date=01-06-2006,7ba9456183393fa1096dcb6b918996ed2075c762e4f5a3576b5ea36f3ac0c8fb,"Mesyuarat Majlis
+
+16. (1) Majlis hendaklah bermesyuarat seberapa kerap yang perlu
+dalam setahun bagi melaksanakan fungsinya.
+
+ (2) Pengerusi hendaklah mempengerusikan semua mesyuarat
+Majlis.
+
+   (3) Sesuatu mesyuarat Majlis hendaklah dipanggil oleh Pengerusi
+melalui notis secara bertulis kepada anggota lain dan mesyuarat
+itu hendaklah diadakan pada masa dan di tempat yang dinyatakan
+dalam notis itu.
+
+  (4) Kuorum Majlis ialah lima orang.
+
+   (5) Keputusan Majlis hendaklah melalui undi majoriti, dan jika
+terdapat bilangan undi yang sama banyak, Pengerusi hendaklah
+mempunyai undi pemutus.
+
+
+","[""my-act-645-ms::s16::33671::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,33671,34267,7ba9456183393fa1096dcb6b918996ed2075c762e4f5a3576b5ea36f3ac0c8fb,"Mesyuarat Majlis
+
+16. (1) Majlis hendaklah bermesyuarat seberapa kerap yang perlu
+dalam setahun bagi melaksanakan fungsinya.
+
+ (2) Pengerusi hendaklah mempengerusikan semua mesyuarat
+Majlis.
+
+   (3) Sesuatu mesyuarat Majlis hendaklah dipanggil oleh Pengerusi
+melalui notis secara bertulis kepada anggota lain dan mesyuarat
+itu hendaklah diadakan pada masa dan di tempat yang dinyatakan
+dalam notis itu.
+
+  (4) Kuorum Majlis ialah lima orang.
+
+   (5) Keputusan Majlis hendaklah melalui undi majoriti, dan jika
+terdapat bilangan undi yang sama banyak, Pengerusi hendaklah
+mempunyai undi pemutus.
+
+
+"
+P007-EN,my-act-694-en::s8::27994,Act 694,8,en,2022-01-01,https://lom.agc.gov.my/act-detail.php?act=694&lang=BI&date=01-01-2022,177adf19661ef0963bd24cb34e39f09d70f3cab0df2ae6f19332dc5700e324d8,"Production of authority card
+
+8. Every officer and junior officer of the Commission when
+acting under this Act shall, on demand, declare his office and
+produce to the person against whom he is acting or from whom
+he seeks any information the authority card issued to him under
+this Act.
+
+
+","[""my-act-694-en::s8::27994::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,27994,28283,177adf19661ef0963bd24cb34e39f09d70f3cab0df2ae6f19332dc5700e324d8,"Production of authority card
+
+8. Every officer and junior officer of the Commission when
+acting under this Act shall, on demand, declare his office and
+produce to the person against whom he is acting or from whom
+he seeks any information the authority card issued to him under
+this Act.
+
+
+"
+P007-MS,my-act-694-ms::s8::30119,Act 694,8,ms,2022-01-01,https://lom.agc.gov.my/act-detail.php?act=694&lang=BM&date=01-01-2022,301caf8ffa4e9488f5562c51209e6c63819e0d1338b12609721b72d9292dda3e,"Pengemukaan kad kuasa
+
+8. Tiap-tiap pegawai dan pegawai rendah Suruhanjaya apabila
+bertindak di bawah Akta ini, hendaklah, apabila diminta,
+mengisytiharkan jawatannya dan mengemukakan kepada orang
+yang terhadapnya dia bertindak atau yang daripadanya dia meminta
+apa-apa maklumat kad kuasa yang dikeluarkan kepadanya di bawah
+Akta ini.
+
+
+","[""my-act-694-ms::s8::30119::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,30119,30456,301caf8ffa4e9488f5562c51209e6c63819e0d1338b12609721b72d9292dda3e,"Pengemukaan kad kuasa
+
+8. Tiap-tiap pegawai dan pegawai rendah Suruhanjaya apabila
+bertindak di bawah Akta ini, hendaklah, apabila diminta,
+mengisytiharkan jawatannya dan mengemukakan kepada orang
+yang terhadapnya dia bertindak atau yang daripadanya dia meminta
+apa-apa maklumat kad kuasa yang dikeluarkan kepadanya di bawah
+Akta ini.
+
+
+"
+P008-EN,my-act-611-en::s54::187334,Act 611,54,en,2023-07-01,https://lom.agc.gov.my/act-detail.php?act=611&lang=BI&date=01-07-2023,09b38f0772173e284a1f7f3a2c95d3cb4deca4e41ba7551fb7379840e9a64528,"                        Places of safety
+
+                        54. (1) The Minister may, by notification in the Gazette, establish
+                        or appoint any place, institution or centre to be a place of safety
+                        for the care and protection of children.
+
+                          (2) The Minister may at any time direct the closing of any
+                        place of safety established or appointed under subsection (1).
+
+
+","[""my-act-611-en::s54::187334::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,187334,187800,09b38f0772173e284a1f7f3a2c95d3cb4deca4e41ba7551fb7379840e9a64528,"                        Places of safety
+
+                        54. (1) The Minister may, by notification in the Gazette, establish
+                        or appoint any place, institution or centre to be a place of safety
+                        for the care and protection of children.
+
+                          (2) The Minister may at any time direct the closing of any
+                        place of safety established or appointed under subsection (1).
+
+
+"
+P008-MS,my-act-611-ms::s54::215795,Act 611,54,ms,2023-07-01,https://lom.agc.gov.my/act-detail.php?act=611&lang=BM&date=01-07-2023,132c24f41034c18bd378e4b29ea027121592cfaf809ab625bbcd2b180be27c66,"                Tempat selamat
+
+                54. (1) Menteri boleh, melalui pemberitahuan dalam Warta,
+                menubuhkan atau menetapkan mana-mana tempat, institusi atau
+                pusat menjadi suatu tempat selamat bagi pemeliharaan dan
+                pelindungan kanak-kanak.
+
+                  (2) Menteri boleh pada bila-bila masa mengarahkan penutupan
+                mana-mana tempat selamat yang ditubuhkan atau ditetapkan
+                di bawah subseksyen (1).
+
+
+","[""my-act-611-ms::s54::215795::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,215795,216286,132c24f41034c18bd378e4b29ea027121592cfaf809ab625bbcd2b180be27c66,"                Tempat selamat
+
+                54. (1) Menteri boleh, melalui pemberitahuan dalam Warta,
+                menubuhkan atau menetapkan mana-mana tempat, institusi atau
+                pusat menjadi suatu tempat selamat bagi pemeliharaan dan
+                pelindungan kanak-kanak.
+
+                  (2) Menteri boleh pada bila-bila masa mengarahkan penutupan
+                mana-mana tempat selamat yang ditubuhkan atau ditetapkan
+                di bawah subseksyen (1).
+
+
+"
+P009-EN,my-act-758-en::s27::101730,Act 758,27,en,2025-01-02,https://lom.agc.gov.my/act-detail.php?act=758&lang=BI&date=02-01-2025,58080f0972933f6f15543c97f938c41101263ea6dd2ba51c5ecaf08ec972568d,"Publication of names of authorized persons and registered
+persons
+
+27. (1) The Bank shall, from time to time, publish in the Gazette a
+list of all licensed persons and any additions to or deletions from the
+list.
+
+  (2) The Bank shall, from time to time, publish a list of approved
+persons and registered persons in such form as the Bank deems
+appropriate.
+
+
+","[""my-act-758-en::s27::101730::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,101730,102089,58080f0972933f6f15543c97f938c41101263ea6dd2ba51c5ecaf08ec972568d,"Publication of names of authorized persons and registered
+persons
+
+27. (1) The Bank shall, from time to time, publish in the Gazette a
+list of all licensed persons and any additions to or deletions from the
+list.
+
+  (2) The Bank shall, from time to time, publish a list of approved
+persons and registered persons in such form as the Bank deems
+appropriate.
+
+
+"
+P009-MS,my-act-758-ms::s27::110944,Act 758,27,ms,2025-01-02,https://lom.agc.gov.my/act-detail.php?act=758&lang=BM&date=02-01-2025,8180b26dc911494b1dc2071291f0abfe816cd80b5c19d9b40548f84238726c32,"Penyiaran nama orang yang diberi kuasa dan orang berdaftar
+
+27. (1) Bank hendaklah, dari semasa ke semasa, menyiarkan dalam
+Warta suatu senarai, semua orang berlesen dan apa-apa tambahan
+kepada atau pemotongan daripada senarai itu.
+
+  (2) Bank hendaklah, dari semasa ke semasa, menyiarkan suatu
+senarai orang yang diluluskan dan orang berdaftar mengikut apa-apa
+cara yang Bank dapati sesuai.
+
+
+","[""my-act-758-ms::s27::110944::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,110944,111338,8180b26dc911494b1dc2071291f0abfe816cd80b5c19d9b40548f84238726c32,"Penyiaran nama orang yang diberi kuasa dan orang berdaftar
+
+27. (1) Bank hendaklah, dari semasa ke semasa, menyiarkan dalam
+Warta suatu senarai, semua orang berlesen dan apa-apa tambahan
+kepada atau pemotongan daripada senarai itu.
+
+  (2) Bank hendaklah, dari semasa ke semasa, menyiarkan suatu
+senarai orang yang diluluskan dan orang berdaftar mengikut apa-apa
+cara yang Bank dapati sesuai.
+
+
+"
+P010-EN,my-act-759-en::s31::110222,Act 759,31,en,2025-01-02,https://lom.agc.gov.my/act-detail.php?act=759&lang=BI&date=02-01-2025,7bed103fd9c9b73923475df70fe4208cba0cfd453885c311877db99f9ae2fe85,"Appointment of Shariah committee member
+
+31. No person shall be appointed, reappointed or accept any
+appointment as a member of a Shariah committee unless such
+person meets the requirements as set out in any standards as may
+be specified by the Bank under subparagraph 29(2)(a)(ii) and has
+obtained the prior written approval of the Bank.
+
+
+","[""my-act-759-en::s31::110222::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,110222,110563,7bed103fd9c9b73923475df70fe4208cba0cfd453885c311877db99f9ae2fe85,"Appointment of Shariah committee member
+
+31. No person shall be appointed, reappointed or accept any
+appointment as a member of a Shariah committee unless such
+person meets the requirements as set out in any standards as may
+be specified by the Bank under subparagraph 29(2)(a)(ii) and has
+obtained the prior written approval of the Bank.
+
+
+"
+P010-MS,my-act-759-ms::s31::119018,Act 759,31,ms,2025-01-02,https://lom.agc.gov.my/act-detail.php?act=759&lang=BM&date=02-01-2025,272482264b65c90f2dc296d0a4dce727e4f4e2586837910dbc12cf31119bcc44,"Pelantikan anggota jawatankuasa Shariah
+
+31. Tiada seorang pun boleh dilantik, dilantik semula atau menerima
+apa-apa pelantikan sebagai anggota jawatankuasa Shariah melainkan
+jika orang itu memenuhi kehendak yang dinyatakan dalam apa-apa
+standard sebagaimana yang ditentukan oleh Bank di bawah
+subperenggan 29(2)(a)(ii) dan telah mendapat kebenaran bertulis
+terdahulu Bank.
+
+
+","[""my-act-759-ms::s31::119018::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,119018,119394,272482264b65c90f2dc296d0a4dce727e4f4e2586837910dbc12cf31119bcc44,"Pelantikan anggota jawatankuasa Shariah
+
+31. Tiada seorang pun boleh dilantik, dilantik semula atau menerima
+apa-apa pelantikan sebagai anggota jawatankuasa Shariah melainkan
+jika orang itu memenuhi kehendak yang dinyatakan dalam apa-apa
+standard sebagaimana yang ditentukan oleh Bank di bawah
+subperenggan 29(2)(a)(ii) dan telah mendapat kebenaran bertulis
+terdahulu Bank.
+
+
+"
+P011-EN,my-act-30-en::s3::8750,Act 30,3,en,2012-08-01,https://lom.agc.gov.my/act-detail.php?act=30&lang=BI&date=01-08-2012,e0ffb0a3ed275ba20e198b0e9002d9d2aa76aeaca5ece9cf93f38d1c94676a36,"Responsibility of Minister
+
+3. The Minister shall, subject to the provisions of this Act, be
+responsible for the general direction of higher education and the
+administration of this Act which shall be in accordance with the
+
+
+
+national policies, strategies and guidelines on higher education
+formulated or determined by an authority established under any
+written law for such purposes.
+
+","[""my-act-30-en::s3::8750::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,8750,9207,3001f4bbb7ed2168bde649b04b07028038fa734c0179d6cf6929bbc31243e05b,"Responsibility of Minister
+
+3. The Minister shall, subject to the provisions of this Act, be
+responsible for the general direction of higher education and the
+administration of this Act which shall be in accordance with the
+10                        Laws of Malaysia                      ACT 30
+
+national policies, strategies and guidelines on higher education
+formulated or determined by an authority established under any
+written law for such purposes.
+
+"
+P011-MS,my-act-30-ms::s3::8939,Act 30,3,ms,2012-08-01,https://lom.agc.gov.my/act-detail.php?act=30&lang=BM&date=01-08-2012,af06173538ddc62fd8ca1ec5a7775ae4fb760cfa0ac03902361e446f494f9792,"Tanggungjawab Menteri
+
+3. Tertakluk    kepada  peruntukan Akta     ini,  Menteri
+bertanggungjawab bagi pengarahan am pelajaran tinggi dan
+
+
+
+pentadbiran Akta ini yang hendaklah selaras dengan dasar, strategi
+dan garis panduan kebangsaan mengenai pendidikan tinggi yang
+dibentuk atau yang ditentukan oleh suatu pihak berkuasa yang
+ditubuhkan di bawah mana-mana undang-undang bertulis bagi
+maksud itu.
+
+","[""my-act-30-ms::s3::8939::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,8939,9403,5350d51afc662fdfbe46207b53735451cd00dd6f91fa5a620d307462645c31a5,"Tanggungjawab Menteri
+
+3. Tertakluk    kepada  peruntukan Akta     ini,  Menteri
+bertanggungjawab bagi pengarahan am pelajaran tinggi dan
+10                Undang-Undang Malaysia                AKTA 30
+
+pentadbiran Akta ini yang hendaklah selaras dengan dasar, strategi
+dan garis panduan kebangsaan mengenai pendidikan tinggi yang
+dibentuk atau yang ditentukan oleh suatu pihak berkuasa yang
+ditubuhkan di bawah mana-mana undang-undang bertulis bagi
+maksud itu.
+
+"
+P012-EN,my-act-342-en::s23::25693,Act 342,23,en,2020-07-01,https://lom.agc.gov.my/act-detail.php?act=342&lang=BI&date=01-07-2020,89be08c55df235c174f9b6e1ad5a7f774303e4a0325496e864ecdc6e67358530,"Prosecution
+
+23. Any authorized officer may appear in court and conduct any
+prosecution with respect to any offence against this Act or any
+regulations made under this Act.
+
+
+","[""my-act-342-en::s23::25693::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,25693,25868,89be08c55df235c174f9b6e1ad5a7f774303e4a0325496e864ecdc6e67358530,"Prosecution
+
+23. Any authorized officer may appear in court and conduct any
+prosecution with respect to any offence against this Act or any
+regulations made under this Act.
+
+
+"
+P012-MS,my-act-342-ms::s23::28938,Act 342,23,ms,2020-07-01,https://lom.agc.gov.my/act-detail.php?act=342&lang=BM&date=01-07-2020,7d4f47b73da254d1a38f95d3c944d314634528631805506fd4da561b72c440c0,"Pendakwaan
+
+23. Mana-mana pegawai diberi kuasa boleh hadir di mahkamah dan
+menjalankan apa-apa pendakwaan berkenaan dengan apa-apa
+kesalahan terhadap Akta ini atau mana-mana peraturan yang dibuat di
+bawah Akta ini.
+
+
+","[""my-act-342-ms::s23::28938::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,28938,29155,7d4f47b73da254d1a38f95d3c944d314634528631805506fd4da561b72c440c0,"Pendakwaan
+
+23. Mana-mana pegawai diberi kuasa boleh hadir di mahkamah dan
+menjalankan apa-apa pendakwaan berkenaan dengan apa-apa
+kesalahan terhadap Akta ini atau mana-mana peraturan yang dibuat di
+bawah Akta ini.
+
+
+"
+P013-EN,my-act-520-en::s26::37777,Act 520,26,en,2017-12-01,https://lom.agc.gov.my/act-detail.php?act=520&lang=BI&date=01-12-2017,3d221dfbaaffdbc284b4df05e20bb519bd7e7e62e1e4f83f2bd0affdd7cd3adc,"Register
+
+26. The Lembaga shall keep and maintain a Register of the
+registered and accredited contractors under this Act.
+
+
+","[""my-act-520-en::s26::37777::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,37777,37901,3d221dfbaaffdbc284b4df05e20bb519bd7e7e62e1e4f83f2bd0affdd7cd3adc,"Register
+
+26. The Lembaga shall keep and maintain a Register of the
+registered and accredited contractors under this Act.
+
+
+"
+P013-MS,my-act-520-ms::s26::40241,Act 520,26,ms,2017-12-01,https://lom.agc.gov.my/act-detail.php?act=520&lang=BM&date=01-12-2017,242de28a9b68144696a62c885ed557bab498f4d508fcdfe94e10b278b4ecd55f,"Daftar
+
+26. Lembaga hendaklah menyimpan dan menyenggara suatu Daftar
+kontraktor berdaftar dan diakreditasi di bawah Akta ini.
+
+
+","[""my-act-520-ms::s26::40241::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,40241,40369,242de28a9b68144696a62c885ed557bab498f4d508fcdfe94e10b278b4ecd55f,"Daftar
+
+26. Lembaga hendaklah menyimpan dan menyenggara suatu Daftar
+kontraktor berdaftar dan diakreditasi di bawah Akta ini.
+
+
+"
+P014-EN,my-act-800-en::s28::32751,Act 800,28,en,2022-09-01,https://lom.agc.gov.my/act-detail.php?act=800&lang=BI&date=01-09-2022,44bc3d7cb9b1ab3436c59fac3be5689f79edfe49ca4cd4aaf9752e2ae7fc9519,"Period for making claim for benefits
+
+28. An insured person who considers that he has lost his employment
+shall submit an application for claim for benefits to the Organization
+within sixty days from the date he considers that he has lost his
+employment.
+
+
+","[""my-act-800-en::s28::32751::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,32751,33008,44bc3d7cb9b1ab3436c59fac3be5689f79edfe49ca4cd4aaf9752e2ae7fc9519,"Period for making claim for benefits
+
+28. An insured person who considers that he has lost his employment
+shall submit an application for claim for benefits to the Organization
+within sixty days from the date he considers that he has lost his
+employment.
+
+
+"
+P014-MS,my-act-800-ms::s28::35748,Act 800,28,ms,2022-09-01,https://lom.agc.gov.my/act-detail.php?act=800&lang=BM&date=01-09-2022,49170fb211a911c335cfd425f0a2c0e9ad837182d1ff5b25791f95e93ed4a777,"Tempoh untuk membuat tuntutan bagi faedah
+
+28. Orang berinsurans yang menganggap bahawa dia telah kehilangan
+pekerjaannya hendaklah mengemukakan permohonan untuk tuntutan
+bagi faedah kepada Pertubuhan dalam masa enam puluh hari dari
+tarikh dia menganggap bahawa dia telah kehilangan pekerjaannya.
+
+
+","[""my-act-800-ms::s28::35748::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,35748,36047,49170fb211a911c335cfd425f0a2c0e9ad837182d1ff5b25791f95e93ed4a777,"Tempoh untuk membuat tuntutan bagi faedah
+
+28. Orang berinsurans yang menganggap bahawa dia telah kehilangan
+pekerjaannya hendaklah mengemukakan permohonan untuk tuntutan
+bagi faedah kepada Pertubuhan dalam masa enam puluh hari dari
+tarikh dia menganggap bahawa dia telah kehilangan pekerjaannya.
+
+
+"
+P015-EN,my-act-852-en::s22::39056,Act 852,22,en,2024-02-02,https://lom.agc.gov.my/act-detail.php?act=852&lang=BI&date=02-02-2024,12c84aed9de12d5455b619adeb10d67165763262aa0e7c821c7f2a2b2f125ee2,"Appointment of analysts
+
+22. (1) The Minister may appoint any person to be an analyst
+for the purposes of this Act.
+
+  (2) The appointment of an analyst made under subsection (1)
+shall be published in the Gazette.
+
+
+","[""my-act-852-en::s22::39056::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,39056,39272,12c84aed9de12d5455b619adeb10d67165763262aa0e7c821c7f2a2b2f125ee2,"Appointment of analysts
+
+22. (1) The Minister may appoint any person to be an analyst
+for the purposes of this Act.
+
+  (2) The appointment of an analyst made under subsection (1)
+shall be published in the Gazette.
+
+
+"
+P015-MS,my-act-852-ms::s22::42018,Act 852,22,ms,2024-02-02,https://lom.agc.gov.my/act-detail.php?act=852&lang=BM&date=02-02-2024,62cf8d909d11dd2ac238a384e1f992adf5ded9882c700bbd2eab81384bf48fb0,"Pelantikan juruanalisis
+
+22. (1) Menteri boleh melantik mana-mana orang untuk menjadi
+juruanalisis bagi maksud Akta ini.
+
+  (2) Pelantikan juruanalisis yang dibuat di bawah subseksyen (1)
+hendaklah disiarkan dalam Warta.
+
+
+","[""my-act-852-ms::s22::42018::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,42018,42241,62cf8d909d11dd2ac238a384e1f992adf5ded9882c700bbd2eab81384bf48fb0,"Pelantikan juruanalisis
+
+22. (1) Menteri boleh melantik mana-mana orang untuk menjadi
+juruanalisis bagi maksud Akta ini.
+
+  (2) Pelantikan juruanalisis yang dibuat di bawah subseksyen (1)
+hendaklah disiarkan dalam Warta.
+
+
+"
+P016-EN,my-act-599-en::s24x::129615,Act 599,24x,en,2021-11-01,https://lom.agc.gov.my/act-detail.php?act=599&lang=BI&date=01-11-2021,8cfebacdb2a90b872491597fac3cc04d336bf1f4c74de202fdfccb2981dc2aba,"                 Restriction on disclosure or circulation of personal data
+
+                 24x. A credit facility provider shall not disclose or circulate the
+                 personal data of a purchaser obtained under a credit sale transaction
+                 to a third party unless the purchaser has been informed of the
+                 purpose of such disclosure or circulation and a written consent
+                 of the purchaser has been obtained.
+
+
+","[""my-act-599-en::s24x::129615::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,129615,130079,8cfebacdb2a90b872491597fac3cc04d336bf1f4c74de202fdfccb2981dc2aba,"                 Restriction on disclosure or circulation of personal data
+
+                 24x. A credit facility provider shall not disclose or circulate the
+                 personal data of a purchaser obtained under a credit sale transaction
+                 to a third party unless the purchaser has been informed of the
+                 purpose of such disclosure or circulation and a written consent
+                 of the purchaser has been obtained.
+
+
+"
+P016-MS,my-act-599-ms::s24x::141306,Act 599,24x,ms,2021-11-01,https://lom.agc.gov.my/act-detail.php?act=599&lang=BM&date=01-11-2021,18bf68c32009755c2fbd8c25f3b47ceba73ee971855b6405a6f8b5b0d63d5d0d,"                          Sekatan ke atas pendedahan atau pengedaran data peribadi
+
+                          24x. Pemberi kemudahan kredit tidak boleh mendedahkan atau
+                          mengedarkan data peribadi pembeli yang diperoleh di bawah
+                          suatu urus niaga jualan kredit kepada pihak ketiga melainkan
+                          jika pembeli itu telah dimaklumkan tujuan pendedahan atau
+                          pengedaran itu dan suatu kebenaran bertulis daripada pembeli
+                          itu telah diperoleh.
+
+
+","[""my-act-599-ms::s24x::141306::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,141306,141866,18bf68c32009755c2fbd8c25f3b47ceba73ee971855b6405a6f8b5b0d63d5d0d,"                          Sekatan ke atas pendedahan atau pengedaran data peribadi
+
+                          24x. Pemberi kemudahan kredit tidak boleh mendedahkan atau
+                          mengedarkan data peribadi pembeli yang diperoleh di bawah
+                          suatu urus niaga jualan kredit kepada pihak ketiga melainkan
+                          jika pembeli itu telah dimaklumkan tujuan pendedahan atau
+                          pengedaran itu dan suatu kebenaran bertulis daripada pembeli
+                          itu telah diperoleh.
+
+
+"
+P017-EN,my-act-730-en::s33::40837,Act 730,33,en,2022-01-11,https://lom.agc.gov.my/act-detail.php?act=730&lang=BI&date=11-01-2022,4f8639b28a833d29c9b05f3f31956b8eaf6b1853eead642eeb42177407b0ec36,"Assistant Controller may retain documents
+
+33. (1) The Assistant Controller may take and retain for such
+duration as he deems necessary, possession of any document obtained
+under this Part.
+
+
+
+
+  (2) The person who provided the document is entitled to be
+supplied, as soon as practicable, with a copy certified by the Assistant
+Controller to be a true copy of the document.
+
+  (3) Notwithstanding the provisions of any other written law, the
+certified copy of the document shall be admissible as evidence as if it
+was the original document.
+
+  (4) If the Assistant Controller is satisfied that the retaining of the
+document is no longer necessary, the Assistant Controller may return
+the document to the person who provided the document, as soon as
+practicable.
+
+
+","[""my-act-730-en::s33::40837::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,40837,41669,003278d74c93d3bee38ae6ea0d79de44882f91ab62ea362eec5b9c6a53fddf62,"Assistant Controller may retain documents
+
+33. (1) The Assistant Controller may take and retain for such
+duration as he deems necessary, possession of any document obtained
+under this Part.
+32                     Laws of Malaysia                      ACT 730
+
+
+  (2) The person who provided the document is entitled to be
+supplied, as soon as practicable, with a copy certified by the Assistant
+Controller to be a true copy of the document.
+
+  (3) Notwithstanding the provisions of any other written law, the
+certified copy of the document shall be admissible as evidence as if it
+was the original document.
+
+  (4) If the Assistant Controller is satisfied that the retaining of the
+document is no longer necessary, the Assistant Controller may return
+the document to the person who provided the document, as soon as
+practicable.
+
+
+"
+P017-MS,my-act-730-ms::s33::46253,Act 730,33,ms,2022-01-11,https://lom.agc.gov.my/act-detail.php?act=730&lang=BM&date=11-01-2022,8739652a09f6b17489177ae05e6f32fec4c9c946ab71d2dc4ccd28ce3f68a60e,"Penolong Pengawal boleh memegang simpan dokumen
+
+33. (1) Penolong Pengawal boleh mengambil dan memegang simpan
+selama apa-apa tempoh yang difikirkannya perlu, milikan mana-mana
+dokumen yang diperoleh di bawah Bahagian ini.
+
+  (2) Orang yang memberikan dokumen itu berhak untuk
+dibekalkan, dengan secepat yang dapat dilaksanakan, suatu salinan
+yang diperakui sah oleh Penolong Pengawal sebagai suatu salinan
+benar dokumen itu.
+
+
+
+  (3) Walau apa pun peruntukan mana-mana undang-undang
+bertulis yang lain, salinan yang diperakui sah bagi dokumen itu boleh
+diterima sebagai keterangan seolah-olah salinan itu ialah dokumen
+asal.
+
+  (4) Jika Penolong Pengawal berpuas hati bahawa dokumen itu
+tidak lagi perlu dipegang simpan, Penolong Pengawal boleh
+mengembalikan dokumen itu kepada orang yang memberikan
+dokumen itu, dengan secepat yang dapat dilaksanakan.
+
+
+","[""my-act-730-ms::s33::46253::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,46253,47177,453638a339b90c958600548862bc6f544ea181daa74ceeccbf7be710097f009f,"Penolong Pengawal boleh memegang simpan dokumen
+
+33. (1) Penolong Pengawal boleh mengambil dan memegang simpan
+selama apa-apa tempoh yang difikirkannya perlu, milikan mana-mana
+dokumen yang diperoleh di bawah Bahagian ini.
+
+  (2) Orang yang memberikan dokumen itu berhak untuk
+dibekalkan, dengan secepat yang dapat dilaksanakan, suatu salinan
+yang diperakui sah oleh Penolong Pengawal sebagai suatu salinan
+benar dokumen itu.
+                            Perihal Dagangan                      35
+
+  (3) Walau apa pun peruntukan mana-mana undang-undang
+bertulis yang lain, salinan yang diperakui sah bagi dokumen itu boleh
+diterima sebagai keterangan seolah-olah salinan itu ialah dokumen
+asal.
+
+  (4) Jika Penolong Pengawal berpuas hati bahawa dokumen itu
+tidak lagi perlu dipegang simpan, Penolong Pengawal boleh
+mengembalikan dokumen itu kepada orang yang memberikan
+dokumen itu, dengan secepat yang dapat dilaksanakan.
+
+
+"
+P018-EN,my-act-171-en::s21::37989,Act 171,21,en,2012-12-01,https://lom.agc.gov.my/act-detail.php?act=171&lang=BI&date=01-12-2012,24dda8ada106c635e6dbbd449f0a6b171ff275262fa1ee1bb14e098009c69c96,"Special meetings
+
+21. (1) The Mayor or President may at any time and shall, at the request
+in writing of not less than one-third of the Councillors, call a special
+meeting of the local authority, and the day fixed for such meeting shall
+be within fourteen days of the presentation of such request.
+
+  (2) The notice of any special meetings shall specify the object of
+the meeting, and no other subjects than those specified in the notice
+shall be discussed at the meeting.
+
+
+","[""my-act-171-en::s21::37989::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,37989,38464,24dda8ada106c635e6dbbd449f0a6b171ff275262fa1ee1bb14e098009c69c96,"Special meetings
+
+21. (1) The Mayor or President may at any time and shall, at the request
+in writing of not less than one-third of the Councillors, call a special
+meeting of the local authority, and the day fixed for such meeting shall
+be within fourteen days of the presentation of such request.
+
+  (2) The notice of any special meetings shall specify the object of
+the meeting, and no other subjects than those specified in the notice
+shall be discussed at the meeting.
+
+
+"
+P018-MS,my-act-171-ms::s21::44130,Act 171,21,ms,2012-12-01,https://lom.agc.gov.my/act-detail.php?act=171&lang=BM&date=01-12-2012,53c29f9bbda43bc22479ac8ad7eebf987e502e832cb5b3342cee3a806c29f192,"Mesyuarat khas
+
+21. (1) Datuk Bandar atau Yang Dipertua boleh pada bila-bila masa
+dan hendaklah, atas permintaan bertulis daripada tidak kurang satu
+pertiga daripada Anggota Majlis, memanggil suatu mesyuarat khas
+pihak berkuasa tempatan, dan hari yang ditetapkan untuk mesyuarat
+itu hendaklah dalam masa empat belas hari dari permintaan itu
+disampaikan.
+
+  (2) Notis mengenai sesuatu mesyuarat khas hendaklah menyatakan
+tujuan mesyuarat itu, dan tiada apa-apa perkara yang lain daripada
+perkara yang dinyatakan dalam notis itu boleh dibincangkan dalam
+mesyuarat itu.
+
+
+","[""my-act-171-ms::s21::44130::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,44130,44699,53c29f9bbda43bc22479ac8ad7eebf987e502e832cb5b3342cee3a806c29f192,"Mesyuarat khas
+
+21. (1) Datuk Bandar atau Yang Dipertua boleh pada bila-bila masa
+dan hendaklah, atas permintaan bertulis daripada tidak kurang satu
+pertiga daripada Anggota Majlis, memanggil suatu mesyuarat khas
+pihak berkuasa tempatan, dan hari yang ditetapkan untuk mesyuarat
+itu hendaklah dalam masa empat belas hari dari permintaan itu
+disampaikan.
+
+  (2) Notis mengenai sesuatu mesyuarat khas hendaklah menyatakan
+tujuan mesyuarat itu, dan tiada apa-apa perkara yang lain daripada
+perkara yang dinyatakan dalam notis itu boleh dibincangkan dalam
+mesyuarat itu.
+
+
+"
+P019-EN,my-act-56-en::s70::98647,Act 56,70,en,2017-11-01,https://lom.agc.gov.my/act-detail.php?act=56&lang=BI&date=01-11-2017,c0d0eb98c0eee49a72127a91fc79f0e3129dfb160d5809e0cd9807a20c58b4f2,"Admission of execution by party to attested document
+
+70. The admission of a party to an attested document of its
+execution by himself shall be sufficient proof of its execution
+as against him, though it is a document required by law to be
+attested.
+
+
+
+","[""my-act-56-en::s70::98647::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,98647,98965,9c5e256c43e93c3b89f740c9009eddeb5072069317aa02036b45e3a6f90b9669,"Admission of execution by party to attested document
+
+70. The admission of a party to an attested document of its
+execution by himself shall be sufficient proof of its execution
+as against him, though it is a document required by law to be
+attested.
+56                      Laws of Malaysia                   Act 56
+
+"
+P019-MS,my-act-56-ms::s70::115704,Act 56,70,ms,2017-11-01,https://lom.agc.gov.my/act-detail.php?act=56&lang=BM&date=01-11-2017,3538d537929603e7ea022d40b1dedc8719259b3ce1fa1c51dc37e59bec2a5d84,"Pengakuan penyempurnaan oleh pihak kepada dokumen yang
+diakusaksikan
+
+70. Pengakuan oleh suatu pihak kepada sesuatu dokumen yang
+diaku saksi bahawa dia telah menyempurnakan dokumen itu sendiri
+hendaklah menjadi bukti yang cukup mengenai penyempurnaannya
+bagi menentangnya, walaupun ia ialah suatu dokumen yang
+dikehendaki oleh undang-undang supaya diakusaksikan.
+
+
+","[""my-act-56-ms::s70::115704::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,115704,116069,3538d537929603e7ea022d40b1dedc8719259b3ce1fa1c51dc37e59bec2a5d84,"Pengakuan penyempurnaan oleh pihak kepada dokumen yang
+diakusaksikan
+
+70. Pengakuan oleh suatu pihak kepada sesuatu dokumen yang
+diaku saksi bahawa dia telah menyempurnakan dokumen itu sendiri
+hendaklah menjadi bukti yang cukup mengenai penyempurnaannya
+bagi menentangnya, walaupun ia ialah suatu dokumen yang
+dikehendaki oleh undang-undang supaya diakusaksikan.
+
+
+"
+P020-EN,my-act-672-en::s24::47731,Act 672,24,en,2017-11-01,https://lom.agc.gov.my/act-detail.php?act=672&lang=BI&date=01-11-2017,303d1b8cd80decdf9a2176e90cdeef15d35d570d969ce2098f8b49787f342e5e,"Effective date of revocation of licence
+
+24. The revocation of a licence under section 23 shall take
+effect—
+
+     (a) on a date specified by the Director General in the written
+         notice given under subsection 23(4); or
+
+     (b) if no date is specified in the written notice given under
+         subsection 23(4), on the expiry of thirty days from the
+         date on which the notice is served on the licensee.
+
+
+","[""my-act-672-en::s24::47731::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,47731,48154,303d1b8cd80decdf9a2176e90cdeef15d35d570d969ce2098f8b49787f342e5e,"Effective date of revocation of licence
+
+24. The revocation of a licence under section 23 shall take
+effect—
+
+     (a) on a date specified by the Director General in the written
+         notice given under subsection 23(4); or
+
+     (b) if no date is specified in the written notice given under
+         subsection 23(4), on the expiry of thirty days from the
+         date on which the notice is served on the licensee.
+
+
+"
+P020-MS,my-act-672-ms::s24::51614,Act 672,24,ms,2017-11-01,https://lom.agc.gov.my/act-detail.php?act=672&lang=BM&date=01-11-2017,7fa914dea8d1c767a4f76e4d27b3fcdaec121621b40002ff0c4a66548364ab25,"Tarikh berkuat kuasa pembatalan lesen
+
+24. Pembatalan suatu lesen di bawah seksyen 23 hendaklah
+berkuat kuasa pada—
+
+     (a) pada suatu tarikh yang dinyatakan oleh Ketua Pengarah
+         dalam notis bertulis yang diberikan di bawah
+         subseksyen 23(4); atau
+
+     (b) jika tiada tarikh yang dinyatakan dalam notis bertulis
+         yang diberikan di bawah subseksyen 23(4), apabila habis
+         tempoh tiga puluh hari dari tarikh notis itu disampaikan
+         kepada pemegang lesen itu.
+
+
+","[""my-act-672-ms::s24::51614::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,51614,52114,7fa914dea8d1c767a4f76e4d27b3fcdaec121621b40002ff0c4a66548364ab25,"Tarikh berkuat kuasa pembatalan lesen
+
+24. Pembatalan suatu lesen di bawah seksyen 23 hendaklah
+berkuat kuasa pada—
+
+     (a) pada suatu tarikh yang dinyatakan oleh Ketua Pengarah
+         dalam notis bertulis yang diberikan di bawah
+         subseksyen 23(4); atau
+
+     (b) jika tiada tarikh yang dinyatakan dalam notis bertulis
+         yang diberikan di bawah subseksyen 23(4), apabila habis
+         tempoh tiga puluh hari dari tarikh notis itu disampaikan
+         kepada pemegang lesen itu.
+
+
+"
+P021-EN,my-act-645-en::s28::38057,Act 645,28,en,2006-06-01,https://lom.agc.gov.my/act-detail.php?act=645&lang=BI&date=01-06-2006,16a80995842204e4122b66041faa335e103e8eba330cf0523aec32f14836e820,"Objection
+
+28. An owner of the site or any other person affected or likely
+to be affected by the designation of the site as a heritage site may
+make an objection to the designation of the site by serving a notice
+of objection on the Commissioner within thirty days from the date
+of the publication of the notice under paragraph 27(2)(a).
+
+
+","[""my-act-645-en::s28::38057::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,38057,38397,16a80995842204e4122b66041faa335e103e8eba330cf0523aec32f14836e820,"Objection
+
+28. An owner of the site or any other person affected or likely
+to be affected by the designation of the site as a heritage site may
+make an objection to the designation of the site by serving a notice
+of objection on the Commissioner within thirty days from the date
+of the publication of the notice under paragraph 27(2)(a).
+
+
+"
+P021-MS,my-act-645-ms::s28::41468,Act 645,28,ms,2006-06-01,https://lom.agc.gov.my/act-detail.php?act=645&lang=BM&date=01-06-2006,a8f2b9c51b8d4f9585b1a2fd601177c5ffa3f71d5fe4771dd434b6140b67b693,"Bantahan
+
+28. Pemunya tapak atau mana-mana orang lain yang terjejas atau
+berkemungkinan akan terjejas oleh penetapan tapak sebagai tapak
+warisan boleh membuat bantahan terhadap penetapan tapak itu
+dengan menyampaikan notis bantahan kepada Pesuruhjaya dalam
+masa tiga puluh hari dari tarikh penyiaran notis di bawah
+perenggan 27(2)(a).
+
+
+","[""my-act-645-ms::s28::41468::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,41468,41805,a8f2b9c51b8d4f9585b1a2fd601177c5ffa3f71d5fe4771dd434b6140b67b693,"Bantahan
+
+28. Pemunya tapak atau mana-mana orang lain yang terjejas atau
+berkemungkinan akan terjejas oleh penetapan tapak sebagai tapak
+warisan boleh membuat bantahan terhadap penetapan tapak itu
+dengan menyampaikan notis bantahan kepada Pesuruhjaya dalam
+masa tiga puluh hari dari tarikh penyiaran notis di bawah
+perenggan 27(2)(a).
+
+
+"
+P022-EN,my-act-694-en::s47::100551,Act 694,47,en,2022-01-01,https://lom.agc.gov.my/act-detail.php?act=694&lang=BI&date=01-01-2022,c144f2c2e86d5ea6738d0b0855d46e190e6a51af49368dc3410d813a8ff2526c,"Legal obligation to give information
+
+47. Subject to such limitation as is provided under this Act,
+every person required by an officer of the Commission or a
+police officer to give any information on any subject which it
+is such officer’s duty to inquire into under this Act and which
+is in that person’s power to give, shall be legally bound to give
+the information.
+
+
+","[""my-act-694-en::s47::100551::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,100551,100922,c144f2c2e86d5ea6738d0b0855d46e190e6a51af49368dc3410d813a8ff2526c,"Legal obligation to give information
+
+47. Subject to such limitation as is provided under this Act,
+every person required by an officer of the Commission or a
+police officer to give any information on any subject which it
+is such officer’s duty to inquire into under this Act and which
+is in that person’s power to give, shall be legally bound to give
+the information.
+
+
+"
+P022-MS,my-act-694-ms::s47::111357,Act 694,47,ms,2022-01-01,https://lom.agc.gov.my/act-detail.php?act=694&lang=BM&date=01-01-2022,e66dc6938143342d32067c4a77b8c45eff915b5094d9b319f0353f33812a829b,"Obligasi di sisi undang-undang untuk memberikan maklumat
+
+47. Tertakluk pada apa-apa batasan yang diperuntukkan di bawah
+Akta ini, tiap-tiap orang yang dikehendaki oleh seseorang pegawai
+Suruhanjaya atau seseorang pegawai polis supaya memberikan
+apa-apa maklumat tentang apa-apa perkara yang menjadi kewajipan
+pegawai itu untuk menyiasatnya di bawah Akta ini dan yang
+orang itu berkuasa memberikannya, hendaklah terikat di sisi
+undang-undang untuk memberikan maklumat itu.
+
+
+","[""my-act-694-ms::s47::111357::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,111357,111832,e66dc6938143342d32067c4a77b8c45eff915b5094d9b319f0353f33812a829b,"Obligasi di sisi undang-undang untuk memberikan maklumat
+
+47. Tertakluk pada apa-apa batasan yang diperuntukkan di bawah
+Akta ini, tiap-tiap orang yang dikehendaki oleh seseorang pegawai
+Suruhanjaya atau seseorang pegawai polis supaya memberikan
+apa-apa maklumat tentang apa-apa perkara yang menjadi kewajipan
+pegawai itu untuk menyiasatnya di bawah Akta ini dan yang
+orang itu berkuasa memberikannya, hendaklah terikat di sisi
+undang-undang untuk memberikan maklumat itu.
+
+
+"
+P023-EN,my-act-611-en::s89::236521,Act 611,89,en,2023-07-01,https://lom.agc.gov.my/act-detail.php?act=611&lang=BI&date=01-07-2023,23e6cec4b1d766c16747c3a865e740e3ed2e0a7c84b74c6d13b6e4327c32b056,"                        Parents or guardian may be required to withdraw
+
+                        89. If in any case the Court For Children considers it necessary
+                        in the best interests of the child, the Court may require his parents
+                        or guardian, as the case may be, to withdraw from the Court.
+
+
+
+
+
+
+
+
+","[""my-act-611-en::s89::236521::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,236521,237069,5ce5e20c83bee2a4be84338c65c54325e90bdb22dc3e976eaf36730478825993,"                        Parents or guardian may be required to withdraw
+
+                        89. If in any case the Court For Children considers it necessary
+                        in the best interests of the child, the Court may require his parents
+                        or guardian, as the case may be, to withdraw from the Court.
+
+
+
+
+WJW22/0178 BI.indd 99                                                                           04/08/2023 3:33 PM
+                 100                        Laws of Malaysia                  Act 611
+
+"
+P023-MS,my-act-611-ms::s89::272388,Act 611,89,ms,2023-07-01,https://lom.agc.gov.my/act-detail.php?act=611&lang=BM&date=01-07-2023,e13bd9957d51c88e7522a569b911eef9c270292e1c97c40bb593a0bb94d7978f,"                         Ibu dan bapa atau penjaga boleh disuruh keluar
+
+                         89. Jika dalam mana-mana kes difikirkan perlu oleh Mahkamah
+                         Bagi Kanak-Kanak demi kepentingan kanak-kanak itu, Mahkamah
+                         itu boleh menghendaki ibu dan bapa atau penjaganya, mengikut
+                         mana-mana yang berkenaan, keluar dari Mahkamah itu.
+
+
+","[""my-act-611-ms::s89::272388::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,272388,272796,e13bd9957d51c88e7522a569b911eef9c270292e1c97c40bb593a0bb94d7978f,"                         Ibu dan bapa atau penjaga boleh disuruh keluar
+
+                         89. Jika dalam mana-mana kes difikirkan perlu oleh Mahkamah
+                         Bagi Kanak-Kanak demi kepentingan kanak-kanak itu, Mahkamah
+                         itu boleh menghendaki ibu dan bapa atau penjaganya, mengikut
+                         mana-mana yang berkenaan, keluar dari Mahkamah itu.
+
+
+"
+P024-EN,my-act-758-en::s25::100261,Act 758,25,en,2025-01-02,https://lom.agc.gov.my/act-detail.php?act=758&lang=BI&date=02-01-2025,5f0fad87ba3941f7586e3e0ffcd179c255911eb98278c6b81a4bd4a9fbb18737,"Establishment or relocation of office of authorized persons
+
+25. (1) Unless otherwise specified by the Bank, no licensed person
+shall establish or relocate an office in or outside Malaysia without the
+prior written approval of the Bank.
+
+  (2) Where an approved person establishes or relocates an office in
+or outside Malaysia, such approved person shall notify the Bank in
+writing within such period as may be specified by the Bank.
+
+
+","[""my-act-758-en::s25::100261::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,100261,100697,5f0fad87ba3941f7586e3e0ffcd179c255911eb98278c6b81a4bd4a9fbb18737,"Establishment or relocation of office of authorized persons
+
+25. (1) Unless otherwise specified by the Bank, no licensed person
+shall establish or relocate an office in or outside Malaysia without the
+prior written approval of the Bank.
+
+  (2) Where an approved person establishes or relocates an office in
+or outside Malaysia, such approved person shall notify the Bank in
+writing within such period as may be specified by the Bank.
+
+
+"
+P024-MS,my-act-758-ms::s25::109097,Act 758,25,ms,2025-01-02,https://lom.agc.gov.my/act-detail.php?act=758&lang=BM&date=02-01-2025,0ef688dc57308583eab7b676a39a4f05adeb99eccbc33b26c3783472b4fb7adf,"Penubuhan atau penempatan semula pejabat orang yang diberi
+kuasa
+
+25. (1) Melainkan jika ditentukan selainnya oleh Bank, tiada orang
+berlesen pun boleh menubuhkan atau menempatkan semula suatu
+pejabat di dalam atau di luar Malaysia tanpa kebenaran bertulis
+terdahulu Bank.
+
+
+
+  (2) Jika orang yang diluluskan menubuhkan atau menempatkan
+semula suatu pejabat di dalam atau di luar Malaysia, orang yang
+diluluskan itu hendaklah memberitahu Bank secara bertulis dalam
+apa-apa tempoh sebagaimana yang ditentukan oleh Bank.
+
+
+","[""my-act-758-ms::s25::109097::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,109097,109682,56a59f81c3c0ff33b4ac930ea6758f07de371b0607457a4167e8084c1848100a,"Penubuhan atau penempatan semula pejabat orang yang diberi
+kuasa
+
+25. (1) Melainkan jika ditentukan selainnya oleh Bank, tiada orang
+berlesen pun boleh menubuhkan atau menempatkan semula suatu
+pejabat di dalam atau di luar Malaysia tanpa kebenaran bertulis
+terdahulu Bank.
+74                  Undang-Undang Malaysia              AKTA 758
+
+  (2) Jika orang yang diluluskan menubuhkan atau menempatkan
+semula suatu pejabat di dalam atau di luar Malaysia, orang yang
+diluluskan itu hendaklah memberitahu Bank secara bertulis dalam
+apa-apa tempoh sebagaimana yang ditentukan oleh Bank.
+
+
+"
+P025-EN,my-act-759-en::s30::109194,Act 759,30,en,2025-01-02,https://lom.agc.gov.my/act-detail.php?act=759&lang=BI&date=02-01-2025,05b309ee9261341bef03fbfe695e684a5930e5e73390209dc677ae7a8e487ac4,"Establishment of Shariah committee
+
+30. (1) A licensed person shall establish a Shariah committee for
+purposes of advising the licensed person in ensuring its business,
+affairs and activities comply with Shariah.
+
+ (2) For the purposes of subsection (1), where there is more than
+one licensed person within a financial group, one of the licensed
+
+
+
+persons may apply to the Bank for the establishment of a single
+Shariah committee within the financial group and the Bank may
+approve the application in writing if the Bank is satisfied that the
+Shariah committee so established is capable of ensuring
+compliance with Shariah by all licensed persons within the
+financial group.
+
+  (3) The Bank may require an approved person or operator of
+a designated payment system to establish a Shariah committee for
+purposes of advising the approved person or operator of a
+designated payment system in ensuring their business, affairs and
+activities comply with Shariah.
+
+
+","[""my-act-759-en::s30::109194::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,109194,110222,cadfaebf62895477c9fd9bc68d72da696a7ff1892dba1ed9cbd1a3b8db1daee1,"Establishment of Shariah committee
+
+30. (1) A licensed person shall establish a Shariah committee for
+purposes of advising the licensed person in ensuring its business,
+affairs and activities comply with Shariah.
+
+ (2) For the purposes of subsection (1), where there is more than
+one licensed person within a financial group, one of the licensed
+70                       Laws of Malaysia                   ACT 759
+
+persons may apply to the Bank for the establishment of a single
+Shariah committee within the financial group and the Bank may
+approve the application in writing if the Bank is satisfied that the
+Shariah committee so established is capable of ensuring
+compliance with Shariah by all licensed persons within the
+financial group.
+
+  (3) The Bank may require an approved person or operator of
+a designated payment system to establish a Shariah committee for
+purposes of advising the approved person or operator of a
+designated payment system in ensuring their business, affairs and
+activities comply with Shariah.
+
+
+"
+P025-MS,my-act-759-ms::s30::117854,Act 759,30,ms,2025-01-02,https://lom.agc.gov.my/act-detail.php?act=759&lang=BM&date=02-01-2025,cee9c69843c5dcb5a34e893fc3745c395a02e88ae24de70314a43078a9ef9c77,"Penubuhan jawatankuasa Shariah
+
+30. (1) Orang berlesen hendaklah menubuhkan jawatankuasa
+Shariah bagi maksud menasihati orang berlesen itu dalam memastikan
+bahawa perniagaannya, hal ehwalnya dan aktivitinya mematuhi
+Shariah.
+
+  (2) Bagi maksud subseksyen (1), jika terdapat lebih daripada satu
+orang berlesen dalam suatu kumpulan kewangan, salah satu daripada
+orang berlesen boleh memohon kepada Bank bagi penubuhan
+jawatankuasa Shariah tunggal dalam kumpulan kewangan itu dan
+Bank boleh meluluskan permohonan itu secara bertulis sekiranya Bank
+berpuas hati bahawa jawatankuasa Shariah yang ditubuhkan itu
+berkeupayaan untuk memastikan pematuhan Shariah oleh semua orang
+berlesen dalam kumpulan kewangan itu.
+
+  (3) Bank boleh menghendaki orang yang diluluskan atau
+pengendali sistem pembayaran yang ditetapkan untuk menubuhkan
+jawatankuasa Shariah bagi maksud menasihatkan orang yang
+diluluskan atau pengendali sistem pembayaran yang ditetapkan itu
+bagi memastikan perniagaan, hal ehwal dan aktiviti orang yang
+
+
+
+diluluskan atau pengendali sistem pembayaran yang ditetapkan itu
+mematuhi Shariah.
+
+
+","[""my-act-759-ms::s30::117854::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,117854,119018,c85ff3605d5fec65af9a3357a2ce4cc8b278b8a2e04d6df6346fe403ef40ec33,"Penubuhan jawatankuasa Shariah
+
+30. (1) Orang berlesen hendaklah menubuhkan jawatankuasa
+Shariah bagi maksud menasihati orang berlesen itu dalam memastikan
+bahawa perniagaannya, hal ehwalnya dan aktivitinya mematuhi
+Shariah.
+
+  (2) Bagi maksud subseksyen (1), jika terdapat lebih daripada satu
+orang berlesen dalam suatu kumpulan kewangan, salah satu daripada
+orang berlesen boleh memohon kepada Bank bagi penubuhan
+jawatankuasa Shariah tunggal dalam kumpulan kewangan itu dan
+Bank boleh meluluskan permohonan itu secara bertulis sekiranya Bank
+berpuas hati bahawa jawatankuasa Shariah yang ditubuhkan itu
+berkeupayaan untuk memastikan pematuhan Shariah oleh semua orang
+berlesen dalam kumpulan kewangan itu.
+
+  (3) Bank boleh menghendaki orang yang diluluskan atau
+pengendali sistem pembayaran yang ditetapkan untuk menubuhkan
+jawatankuasa Shariah bagi maksud menasihatkan orang yang
+diluluskan atau pengendali sistem pembayaran yang ditetapkan itu
+bagi memastikan perniagaan, hal ehwal dan aktiviti orang yang
+76                 Undang-Undang Malaysia               AKTA 759
+
+diluluskan atau pengendali sistem pembayaran yang ditetapkan itu
+mematuhi Shariah.
+
+
+"
+P026-EN,my-act-30-en::s10::18664,Act 30,10,en,2012-08-01,https://lom.agc.gov.my/act-detail.php?act=30&lang=BI&date=01-08-2012,66fe3df0456ff0cda5a232271cd449b3f2ba4aba0a01c7f5e5367342beda06f3,"Copies of Statutes, etc., to be kept at office of University
+
+10. Every University shall keep at the office mentioned in section 9
+a copy of each current Statute, Rule, Regulation or other documents
+required to be published under this Act or the Constitution, and shall
+keep the same available at all reasonable hours for inspection by the
+public and, where any books or copies of documents are, under this
+Act or the Constitution, required to be available for purchase by the
+public, such books or copies shall be kept available for purchase at
+such office or at some other place within Malaysia as the University
+may think fit.
+
+","[""my-act-30-en::s10::18664::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,18664,19295,66fe3df0456ff0cda5a232271cd449b3f2ba4aba0a01c7f5e5367342beda06f3,"Copies of Statutes, etc., to be kept at office of University
+
+10. Every University shall keep at the office mentioned in section 9
+a copy of each current Statute, Rule, Regulation or other documents
+required to be published under this Act or the Constitution, and shall
+keep the same available at all reasonable hours for inspection by the
+public and, where any books or copies of documents are, under this
+Act or the Constitution, required to be available for purchase by the
+public, such books or copies shall be kept available for purchase at
+such office or at some other place within Malaysia as the University
+may think fit.
+
+"
+P026-MS,my-act-30-ms::s10::19470,Act 30,10,ms,2012-08-01,https://lom.agc.gov.my/act-detail.php?act=30&lang=BM&date=01-08-2012,166410749084143905e7f0f68070304ccd10ced0e18bd21d23b3faaf7cad0329,"Salinan Statut, dsb., hendaklah disimpan di pejabat Universiti
+
+10. Setiap Universiti hendaklah menyimpan di pejabat yang disebut
+dalam seksyen 9 suatu salinan setiap Statut, Kaedah, Peraturan atau
+suratan lain semasa yang dikehendaki disiarkan di bawah Akta ini
+atau Perlembagaan, dan salinan itu hendaklah sentiasa boleh didapati
+pada setiap masa yang munasabah untuk diperiksa oleh orang awam
+dan jika mana-mana buku atau salinan suratan dikehendaki oleh Akta
+ini atau Perlembagaan supaya diadakan untuk dibeli oleh orang
+awam, buku atau salinan itu hendaklah sentiasa diadakan untuk dibeli
+di pejabat itu atau di sesuatu tempat lain di Malaysia sebagaimana
+yang difikirkan patut oleh Universiti.
+
+","[""my-act-30-ms::s10::19470::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,19470,20171,166410749084143905e7f0f68070304ccd10ced0e18bd21d23b3faaf7cad0329,"Salinan Statut, dsb., hendaklah disimpan di pejabat Universiti
+
+10. Setiap Universiti hendaklah menyimpan di pejabat yang disebut
+dalam seksyen 9 suatu salinan setiap Statut, Kaedah, Peraturan atau
+suratan lain semasa yang dikehendaki disiarkan di bawah Akta ini
+atau Perlembagaan, dan salinan itu hendaklah sentiasa boleh didapati
+pada setiap masa yang munasabah untuk diperiksa oleh orang awam
+dan jika mana-mana buku atau salinan suratan dikehendaki oleh Akta
+ini atau Perlembagaan supaya diadakan untuk dibeli oleh orang
+awam, buku atau salinan itu hendaklah sentiasa diadakan untuk dibeli
+di pejabat itu atau di sesuatu tempat lain di Malaysia sebagaimana
+yang difikirkan patut oleh Universiti.
+
+"
+P027-EN,my-act-342-en::s15::20800,Act 342,15,en,2020-07-01,https://lom.agc.gov.my/act-detail.php?act=342&lang=BI&date=01-07-2020,d42ba7bc7446acdc03e0d5a95114c5ca8855adcf5e446ff1d46541524c6b2929,"Observation or surveillance of contacts
+
+15. (1) An authorized officer may order any contact to undergo
+observation in such place and for such period as he may think fit, or to
+undergo surveillance until he may be discharged without danger to the
+public.
+
+  (2) For the purposes of subsection (1), an authorized officer may
+use such force as may be necessary to ensure compliance with his
+order.
+
+
+","[""my-act-342-en::s15::20800::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,20800,21198,d42ba7bc7446acdc03e0d5a95114c5ca8855adcf5e446ff1d46541524c6b2929,"Observation or surveillance of contacts
+
+15. (1) An authorized officer may order any contact to undergo
+observation in such place and for such period as he may think fit, or to
+undergo surveillance until he may be discharged without danger to the
+public.
+
+  (2) For the purposes of subsection (1), an authorized officer may
+use such force as may be necessary to ensure compliance with his
+order.
+
+
+"
+P027-MS,my-act-342-ms::s15::23229,Act 342,15,ms,2020-07-01,https://lom.agc.gov.my/act-detail.php?act=342&lang=BM&date=01-07-2020,7c2d875b4b708357d695b11ced3ee1c4452495dcf597a87da63853065c5c772b,"Pemerhatian atau pengawasan kontak
+
+15. (1) Seseorang pegawai diberi kuasa boleh memerintahkan
+supaya mana-mana kontak menjalani pemerhatian di mana-mana
+tempat dan bagi apa-apa tempoh yang difikirkannya patut, atau
+menjalani pengawasan sehingga dia boleh dilepaskan tanpa
+membahayakan orang ramai.
+
+  (2) Bagi maksud subseksyen (1), seseorang pegawai diberi kuasa
+boleh menggunakan kekerasan yang perlu untuk memastikan
+perintahnya dipatuhi.
+
+
+","[""my-act-342-ms::s15::23229::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,23229,23674,7c2d875b4b708357d695b11ced3ee1c4452495dcf597a87da63853065c5c772b,"Pemerhatian atau pengawasan kontak
+
+15. (1) Seseorang pegawai diberi kuasa boleh memerintahkan
+supaya mana-mana kontak menjalani pemerhatian di mana-mana
+tempat dan bagi apa-apa tempoh yang difikirkannya patut, atau
+menjalani pengawasan sehingga dia boleh dilepaskan tanpa
+membahayakan orang ramai.
+
+  (2) Bagi maksud subseksyen (1), seseorang pegawai diberi kuasa
+boleh menggunakan kekerasan yang perlu untuk memastikan
+perintahnya dipatuhi.
+
+
+"
+P028-EN,my-act-520-en::s25::36550,Act 520,25,en,2017-12-01,https://lom.agc.gov.my/act-detail.php?act=520&lang=BI&date=01-12-2017,11b2aaea5994ef4c8d630015cdd6484ea4f853b21ea69a2ffd8d34de99a901c2,"Registration of contractors
+
+25. (1) No person shall carry out or complete, undertake to carry
+out or complete any construction work or hold himself out as a
+contractor, unless he is registered with the Lembaga and holds a valid
+certificate of registration issued by the Lembaga under this Act.
+
+ (2) Every certificate of registration shall be in the prescribed
+manner and form.
+
+  (3) The Lembaga may, for the purpose of the registration of
+contractors, impose such conditions as it thinks fit.
+
+
+
+  (4) The Lembaga may suspend, revoke, reinstate or refuse any
+registration of any person under this Act.
+
+  (5) A person aggrieved by the decision of the Lembaga made
+under subsection (4) may, within thirty days after the date the
+decision of the Lembaga was communicated to him, appeal to the
+Minister in writing against the decision and the decision made by the
+Minister shall be final.
+
+
+","[""my-act-520-en::s25::36550::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,36550,37508,bdc6d3dac33d19603352d295f1f8e99206a0b5812419165ee6aed2142cb6e4f4,"Registration of contractors
+
+25. (1) No person shall carry out or complete, undertake to carry
+out or complete any construction work or hold himself out as a
+contractor, unless he is registered with the Lembaga and holds a valid
+certificate of registration issued by the Lembaga under this Act.
+
+ (2) Every certificate of registration shall be in the prescribed
+manner and form.
+
+  (3) The Lembaga may, for the purpose of the registration of
+contractors, impose such conditions as it thinks fit.
+28                        Laws of Malaysia                  ACT 520
+
+  (4) The Lembaga may suspend, revoke, reinstate or refuse any
+registration of any person under this Act.
+
+  (5) A person aggrieved by the decision of the Lembaga made
+under subsection (4) may, within thirty days after the date the
+decision of the Lembaga was communicated to him, appeal to the
+Minister in writing against the decision and the decision made by the
+Minister shall be final.
+
+
+"
+P028-MS,my-act-520-ms::s25::38897,Act 520,25,ms,2017-12-01,https://lom.agc.gov.my/act-detail.php?act=520&lang=BM&date=01-12-2017,abc2272c933a64c15ebf4c413493e140d6a649b73b3be82dded5324424febd8e,"Pendaftaran kontraktor
+
+25. (1) Tiada seorang pun boleh menjalankan atau menyiapkan,
+mengaku janji untuk menjalankan atau menyiapkan mana-mana kerja
+pembinaan atau mengaku dirinya sebagai kontraktor, melainkan jika
+dia berdaftar dengan Lembaga dan memegang suatu perakuan
+pendaftaran yang sah yang dikeluarkan oleh Lembaga di bawah Akta
+ini.
+
+  (2) Tiap-tiap perakuan pendaftaran hendaklah mengikut cara dan
+bentuk yang ditetapkan.
+
+ (3) Lembaga boleh, bagi maksud pendaftaran kontraktor,
+mengenakan apa-apa syarat yang difikirkannya patut.
+
+  (4) Lembaga boleh menggantung, membatalkan, mengembalikan
+semula atau menolak mana-mana pendaftaran mana-mana orang di
+bawah Akta ini.
+
+
+
+  (5) Seseorang yang terkilan dengan keputusan Lembaga yang
+dibuat di bawah subseksyen (4) boleh, dalam tempoh tiga puluh hari
+selepas tarikh keputusan Lembaga dimaklumkan kepadanya, merayu
+kepada Menteri secara bertulis terhadap keputusan itu dan keputusan
+yang dibuat oleh Menteri adalah muktamad.
+
+
+","[""my-act-520-ms::s25::38897::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,38897,39945,09054408078dae79b33505eb7c51ca55412dc1bba0722ec3b32d6aa6e228c211,"Pendaftaran kontraktor
+
+25. (1) Tiada seorang pun boleh menjalankan atau menyiapkan,
+mengaku janji untuk menjalankan atau menyiapkan mana-mana kerja
+pembinaan atau mengaku dirinya sebagai kontraktor, melainkan jika
+dia berdaftar dengan Lembaga dan memegang suatu perakuan
+pendaftaran yang sah yang dikeluarkan oleh Lembaga di bawah Akta
+ini.
+
+  (2) Tiap-tiap perakuan pendaftaran hendaklah mengikut cara dan
+bentuk yang ditetapkan.
+
+ (3) Lembaga boleh, bagi maksud pendaftaran kontraktor,
+mengenakan apa-apa syarat yang difikirkannya patut.
+
+  (4) Lembaga boleh menggantung, membatalkan, mengembalikan
+semula atau menolak mana-mana pendaftaran mana-mana orang di
+bawah Akta ini.
+30                  Undang-Undang Malaysia              AKTA 520
+
+  (5) Seseorang yang terkilan dengan keputusan Lembaga yang
+dibuat di bawah subseksyen (4) boleh, dalam tempoh tiga puluh hari
+selepas tarikh keputusan Lembaga dimaklumkan kepadanya, merayu
+kepada Menteri secara bertulis terhadap keputusan itu dan keputusan
+yang dibuat oleh Menteri adalah muktamad.
+
+
+"
+P029-EN,my-act-800-en::s38::47838,Act 800,38,en,2022-09-01,https://lom.agc.gov.my/act-detail.php?act=800&lang=BI&date=01-09-2022,6aa2df0d1ca796dca83e6b5df7802492221b6743db877a8fd183be221113ebd9,"Benefits not transferable or attachable
+
+38. (1) The right to receive any benefit under this Act shall not be
+transferable or assignable.
+
+ (2) No benefits payable under this Act shall be liable to attachment
+by any decree or order of any court.
+
+
+","[""my-act-800-en::s38::47838::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,47838,48086,6aa2df0d1ca796dca83e6b5df7802492221b6743db877a8fd183be221113ebd9,"Benefits not transferable or attachable
+
+38. (1) The right to receive any benefit under this Act shall not be
+transferable or assignable.
+
+ (2) No benefits payable under this Act shall be liable to attachment
+by any decree or order of any court.
+
+
+"
+P029-MS,my-act-800-ms::s38::51665,Act 800,38,ms,2022-09-01,https://lom.agc.gov.my/act-detail.php?act=800&lang=BM&date=01-09-2022,8bcae29e427c23fd742e2956f75c25d106e560c8dd27e78496ddbe89b2bd68a8,"Faedah tidak boleh dipindahkan atau ditahan
+
+38. (1) Hak untuk menerima apa-apa faedah di bawah Akta ini
+tidak boleh dipindahkan atau diserahhakkan.
+
+ (2) Tiada apa-apa faedah yang kena dibayar di bawah Akta ini
+boleh ditahan oleh apa-apa dekri atau perintah mana-mana mahkamah.
+
+
+","[""my-act-800-ms::s38::51665::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,51665,51946,8bcae29e427c23fd742e2956f75c25d106e560c8dd27e78496ddbe89b2bd68a8,"Faedah tidak boleh dipindahkan atau ditahan
+
+38. (1) Hak untuk menerima apa-apa faedah di bawah Akta ini
+tidak boleh dipindahkan atau diserahhakkan.
+
+ (2) Tiada apa-apa faedah yang kena dibayar di bawah Akta ini
+boleh ditahan oleh apa-apa dekri atau perintah mana-mana mahkamah.
+
+
+"
+P030-EN,my-act-852-en::s16::33225,Act 852,16,en,2024-02-02,https://lom.agc.gov.my/act-detail.php?act=852&lang=BI&date=02-02-2024,d684bbe575ddf5b1a02e4c6c619a53e204a0fdd48169824bba449bc69590cb2d,"Non-smoking area or place
+
+16. (1) The Minister may, by order published in the Gazette and
+subject to any condition as he deems fit, declare any building
+or part of the building, a place or part of the place, or any area
+or vehicle, where public have access as a non-smoking area or
+place.
+
+  (2) No person shall smoke at the non-smoking area or place
+as declared by the Minister under subsection (1).
+
+   (3) Any person who contravenes subsection (2) commits an
+offence and shall, on conviction, be liable to a fine not exceeding
+five thousand ringgit.
+
+
+","[""my-act-852-en::s16::33225::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,33225,33781,d684bbe575ddf5b1a02e4c6c619a53e204a0fdd48169824bba449bc69590cb2d,"Non-smoking area or place
+
+16. (1) The Minister may, by order published in the Gazette and
+subject to any condition as he deems fit, declare any building
+or part of the building, a place or part of the place, or any area
+or vehicle, where public have access as a non-smoking area or
+place.
+
+  (2) No person shall smoke at the non-smoking area or place
+as declared by the Minister under subsection (1).
+
+   (3) Any person who contravenes subsection (2) commits an
+offence and shall, on conviction, be liable to a fine not exceeding
+five thousand ringgit.
+
+
+"
+P030-MS,my-act-852-ms::s16::35487,Act 852,16,ms,2024-02-02,https://lom.agc.gov.my/act-detail.php?act=852&lang=BM&date=02-02-2024,7fd6e8d07673a038bdff1b964f07bc7fd00a3caa80eb34331b3ea63331cc9c93,"Kawasan atau tempat larangan merokok
+
+16. (1) Menteri boleh, melalui perintah yang disiarkan dalam
+Warta dan tertakluk kepada apa-apa syarat yang difikirkannya patut,
+mengisytiharkan mana-mana bangunan atau bahagian bangunan itu,
+suatu tempat atau bahagian tempat itu, atau mana-mana kawasan
+atau kenderaan, yang orang awam mempunyai akses sebagai suatu
+kawasan atau tempat larangan merokok.
+
+
+
+   (2) Tiada seorang pun boleh merokok di kawasan atau tempat
+larangan merokok sebagaimana yang diisytiharkan oleh Menteri
+di bawah subseksyen (1).
+
+  (3) Mana-mana orang yang melanggar subseksyen (2) melakukan
+suatu kesalahan dan boleh, apabila disabitkan, didenda tidak
+melebihi lima ribu ringgit.
+
+
+","[""my-act-852-ms::s16::35487::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,35487,36247,b0a2efe54328c1e0ecbb66e5eb53df1c6ffa8ad48e3d76b436322b5046623c2c,"Kawasan atau tempat larangan merokok
+
+16. (1) Menteri boleh, melalui perintah yang disiarkan dalam
+Warta dan tertakluk kepada apa-apa syarat yang difikirkannya patut,
+mengisytiharkan mana-mana bangunan atau bahagian bangunan itu,
+suatu tempat atau bahagian tempat itu, atau mana-mana kawasan
+atau kenderaan, yang orang awam mempunyai akses sebagai suatu
+kawasan atau tempat larangan merokok.
+24                 Undang-Undang Malaysia              Akta 852
+
+   (2) Tiada seorang pun boleh merokok di kawasan atau tempat
+larangan merokok sebagaimana yang diisytiharkan oleh Menteri
+di bawah subseksyen (1).
+
+  (3) Mana-mana orang yang melanggar subseksyen (2) melakukan
+suatu kesalahan dan boleh, apabila disabitkan, didenda tidak
+melebihi lima ribu ringgit.
+
+
+"
+P031-EN,my-act-599-en::s20::70296,Act 599,20,en,2021-11-01,https://lom.agc.gov.my/act-detail.php?act=599&lang=BI&date=01-11-2021,17837ae009a6134096ea02c946691bfb0d54c798608fea09372a18855b3132c8,"                 Compliance with safety standards
+
+                 20. No person shall supply, or offer to or advertise for supply, any
+                 goods or services which do not comply with the safety standards
+                 determined under section 19.
+
+
+","[""my-act-599-en::s20::70296::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,70296,70562,17837ae009a6134096ea02c946691bfb0d54c798608fea09372a18855b3132c8,"                 Compliance with safety standards
+
+                 20. No person shall supply, or offer to or advertise for supply, any
+                 goods or services which do not comply with the safety standards
+                 determined under section 19.
+
+
+"
+P031-EN,my-act-599-en::s21::70562,Act 599,21,en,2021-11-01,https://lom.agc.gov.my/act-detail.php?act=599&lang=BI&date=01-11-2021,a0a4a07ba506ebf4103a2fd5e9dec0c74eb46da6927d1c62b8619aa838a328e6,"                 General safety requirement for goods
+
+                 21. In addition and without prejudice to section 20, no person
+                 shall supply, or offer to or advertise for supply, any goods which
+                 are not reasonably safe having regard to all the circumstances,
+                 including—
+
+                             (a) the manner in which, and the purposes for which, the
+                                 goods are being or will be marketed;
+
+                             (b) the get-up of the goods;
+
+                             (c) the use of any mark in relation to the goods; and
+
+                             (d) instructions or warnings in respect of the keeping, use
+                                 or consumption of the goods.
+
+
+
+
+
+
+
+
+","[""my-act-599-en::s21::70562::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,70562,71560,38b1a3e981c9a9ca9fe03ef42d0fb1ab23206e0efa2ddc1b5f29e55de1f98001,"                 General safety requirement for goods
+
+                 21. In addition and without prejudice to section 20, no person
+                 shall supply, or offer to or advertise for supply, any goods which
+                 are not reasonably safe having regard to all the circumstances,
+                 including—
+
+                             (a) the manner in which, and the purposes for which, the
+                                 goods are being or will be marketed;
+
+                             (b) the get-up of the goods;
+
+                             (c) the use of any mark in relation to the goods; and
+
+                             (d) instructions or warnings in respect of the keeping, use
+                                 or consumption of the goods.
+
+
+
+
+WJW21/1045 Act 599.indd 32                                                                 18/03/2022 6:42 PM
+                                                    Consumer Protection                            33
+
+"
+P031-MS,my-act-599-ms::s20::77342,Act 599,20,ms,2021-11-01,https://lom.agc.gov.my/act-detail.php?act=599&lang=BM&date=01-11-2021,dd513b6e0a6f930bf99d4845e9431eb5dd488b555c3c35f9e9473cd08ea26d32,"                          Pematuhan standard keselamatan
+
+                          20. Tiada seorang pun boleh membekalkan, atau menawarkan
+                          atau mengiklankan untuk membekalkan, apa-apa barang atau
+                          perkhidmatan yang tidak mematuhi standard keselamatan yang
+                          ditentukan di bawah seksyen 19.
+
+
+","[""my-act-599-ms::s20::77342::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,77342,77711,dd513b6e0a6f930bf99d4845e9431eb5dd488b555c3c35f9e9473cd08ea26d32,"                          Pematuhan standard keselamatan
+
+                          20. Tiada seorang pun boleh membekalkan, atau menawarkan
+                          atau mengiklankan untuk membekalkan, apa-apa barang atau
+                          perkhidmatan yang tidak mematuhi standard keselamatan yang
+                          ditentukan di bawah seksyen 19.
+
+
+"
+P031-MS,my-act-599-ms::s21::77711,Act 599,21,ms,2021-11-01,https://lom.agc.gov.my/act-detail.php?act=599&lang=BM&date=01-11-2021,4c9de7a824a4e344ee99b94dbf528830cd7071a115882df88ab5ec19f366c494,"                          Kehendak keselamatan umum bagi barang
+
+                          21. Sebagai tambahan dan tanpa menjejaskan seksyen 20, tiada
+                          seorang pun boleh membekalkan, atau menawarkan atau mengiklankan
+                          untuk membekalkan, apa-apa barang yang tidak semunasabahnya
+                          selamat dengan mengambil kira semua hal keadaan, termasuk—
+
+                               (a) cara, dan maksud yang baginya, barang itu sedang
+                                   dipasarkan atau akan dipasarkan;
+
+                               (b) penyediaan barang itu;
+
+                               (c) penggunaan apa-apa cap berhubung dengan barang itu;
+                                   dan
+
+                               (d) arahan atau amaran berkenaan dengan penyimpanan,
+                                   kegunaan atau penggunaan barang itu.
+
+
+","[""my-act-599-ms::s21::77711::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,77711,78623,4c9de7a824a4e344ee99b94dbf528830cd7071a115882df88ab5ec19f366c494,"                          Kehendak keselamatan umum bagi barang
+
+                          21. Sebagai tambahan dan tanpa menjejaskan seksyen 20, tiada
+                          seorang pun boleh membekalkan, atau menawarkan atau mengiklankan
+                          untuk membekalkan, apa-apa barang yang tidak semunasabahnya
+                          selamat dengan mengambil kira semua hal keadaan, termasuk—
+
+                               (a) cara, dan maksud yang baginya, barang itu sedang
+                                   dipasarkan atau akan dipasarkan;
+
+                               (b) penyediaan barang itu;
+
+                               (c) penggunaan apa-apa cap berhubung dengan barang itu;
+                                   dan
+
+                               (d) arahan atau amaran berkenaan dengan penyimpanan,
+                                   kegunaan atau penggunaan barang itu.
+
+
+"
+P032-EN,my-act-730-en::s34::41669,Act 730,34,en,2022-01-11,https://lom.agc.gov.my/act-detail.php?act=730&lang=BI&date=11-01-2022,bc62957d473b5d154f34fd1afaa591c73857bbc545e8a72b7bba269eef084de8,"Access to records
+
+34. (1) Any person shall, if at any time directed by the Assistant
+Controller, allow the Assistant Controller access to his books,
+records, accounts, documents, computerized data, goods or thing for
+the purpose of carrying out any of the Assistant Controller’s
+functions or powers under this Act.
+
+  (2) Any person who fails to comply with the direction under
+subsection (1) commits an offence.
+
+
+","[""my-act-730-en::s34::41669::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,41669,42085,bc62957d473b5d154f34fd1afaa591c73857bbc545e8a72b7bba269eef084de8,"Access to records
+
+34. (1) Any person shall, if at any time directed by the Assistant
+Controller, allow the Assistant Controller access to his books,
+records, accounts, documents, computerized data, goods or thing for
+the purpose of carrying out any of the Assistant Controller’s
+functions or powers under this Act.
+
+  (2) Any person who fails to comply with the direction under
+subsection (1) commits an offence.
+
+
+"
+P032-EN,my-act-730-en::s46::56773,Act 730,46,en,2022-01-11,https://lom.agc.gov.my/act-detail.php?act=730&lang=BI&date=11-01-2022,911776b534216c4e0392f30ecfe389917d33d7fcc2e00a58b4a6954d93ce21f1,"List of things seized
+
+46. (1) Except as provided in subsection (2), where any book,
+record, accounts, document, computerized data, goods or thing is
+seized under this Part, the Assistant Controller who effected the
+seizure shall as soon as practicable prepare a list of the things seized
+and immediately deliver a copy of the list signed by him to the
+occupier of the premises which has been searched, or to his agent or
+servant, at the premises.
+
+  (2) Where the premises are unoccupied, the Assistant Controller
+who effected the seizure shall wherever possible post a list of the
+things seized conspicuously on the premises.
+
+
+","[""my-act-730-en::s46::56773::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,56773,57403,911776b534216c4e0392f30ecfe389917d33d7fcc2e00a58b4a6954d93ce21f1,"List of things seized
+
+46. (1) Except as provided in subsection (2), where any book,
+record, accounts, document, computerized data, goods or thing is
+seized under this Part, the Assistant Controller who effected the
+seizure shall as soon as practicable prepare a list of the things seized
+and immediately deliver a copy of the list signed by him to the
+occupier of the premises which has been searched, or to his agent or
+servant, at the premises.
+
+  (2) Where the premises are unoccupied, the Assistant Controller
+who effected the seizure shall wherever possible post a list of the
+things seized conspicuously on the premises.
+
+
+"
+P032-MS,my-act-730-ms::s34::47177,Act 730,34,ms,2022-01-11,https://lom.agc.gov.my/act-detail.php?act=730&lang=BM&date=11-01-2022,5f6b2c68369b3fdcfd277b961c4b4b0fdf1a58f09b8baaba2f2433e5bc2cd43b,"Akses kepada rekod
+
+34. (1) Mana-mana orang hendaklah, jika pada bila-bila masa
+diarahkan oleh Penolong Pengawal, membenarkan Penolong
+Pengawal akses kepada buku, rekod, akaun, dokumen, data
+berkomputer, barang-barang atau benda bagi maksud menjalankan
+mana-mana fungsi atau kuasa Penolong Pengawal di bawah Akta ini.
+
+  (2) Mana-mana orang yang tidak mematuhi arahan di bawah
+subseksyen (1) melakukan suatu kesalahan.
+
+
+","[""my-act-730-ms::s34::47177::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,47177,47598,5f6b2c68369b3fdcfd277b961c4b4b0fdf1a58f09b8baaba2f2433e5bc2cd43b,"Akses kepada rekod
+
+34. (1) Mana-mana orang hendaklah, jika pada bila-bila masa
+diarahkan oleh Penolong Pengawal, membenarkan Penolong
+Pengawal akses kepada buku, rekod, akaun, dokumen, data
+berkomputer, barang-barang atau benda bagi maksud menjalankan
+mana-mana fungsi atau kuasa Penolong Pengawal di bawah Akta ini.
+
+  (2) Mana-mana orang yang tidak mematuhi arahan di bawah
+subseksyen (1) melakukan suatu kesalahan.
+
+
+"
+P032-MS,my-act-730-ms::s46::64182,Act 730,46,ms,2022-01-11,https://lom.agc.gov.my/act-detail.php?act=730&lang=BM&date=11-01-2022,5d16791647e93ec3202d45b0055f892a2db0db5ac6f4bdde3fed51fa5b8395b2,"Senarai benda yang disita
+
+46. (1) Kecuali sebagaimana yang diperuntukkan dalam subseksyen
+(2), jika apa-apa buku, rekod, akaun, dokumen, data berkomputer,
+barang atau benda disita di bawah Bahagian ini, Penolong Pengawal
+yang melakukan penyitaan itu hendaklah dengan secepat yang dapat
+dilaksanakan menyediakan senarai benda yang disita itu dan dengan
+segera menyerahkan suatu salinan senarai itu yang ditandatangani
+olehnya kepada penghuni premis yang digeledah itu, atau kepada ejen
+atau pekhidmatnya, di premis itu.
+
+  (2) Jika premis itu tidak berpenghuni, Penolong Pengawal yang
+melakukan penyitaan itu hendaklah bilamana mungkin menampalkan
+senarai benda yang disita itu di tempat yang mudah dilihat di premis
+itu.
+
+
+","[""my-act-730-ms::s46::64182::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,64182,64906,5d16791647e93ec3202d45b0055f892a2db0db5ac6f4bdde3fed51fa5b8395b2,"Senarai benda yang disita
+
+46. (1) Kecuali sebagaimana yang diperuntukkan dalam subseksyen
+(2), jika apa-apa buku, rekod, akaun, dokumen, data berkomputer,
+barang atau benda disita di bawah Bahagian ini, Penolong Pengawal
+yang melakukan penyitaan itu hendaklah dengan secepat yang dapat
+dilaksanakan menyediakan senarai benda yang disita itu dan dengan
+segera menyerahkan suatu salinan senarai itu yang ditandatangani
+olehnya kepada penghuni premis yang digeledah itu, atau kepada ejen
+atau pekhidmatnya, di premis itu.
+
+  (2) Jika premis itu tidak berpenghuni, Penolong Pengawal yang
+melakukan penyitaan itu hendaklah bilamana mungkin menampalkan
+senarai benda yang disita itu di tempat yang mudah dilihat di premis
+itu.
+
+
+"
+P033-EN,my-act-171-en::s22::38464,Act 171,22,en,2012-12-01,https://lom.agc.gov.my/act-detail.php?act=171&lang=BI&date=01-12-2012,829f81b572e7c2ba38c3a6de7da7b005265fa2fbe9cffd082fb4518752af4a98,"Notice of meetings
+
+22. Notice of the time and place of every meeting of the local
+authority shall be served on every Councillor either personally or by
+leaving the same at his usual place of residence or at his business
+address not less than twenty-four hours before the meeting:
+
+ Provided that the accidental omission to serve a notice on any
+Councillor shall not affect the validity of any meeting.
+
+
+","[""my-act-171-en::s22::38464::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,38464,38869,829f81b572e7c2ba38c3a6de7da7b005265fa2fbe9cffd082fb4518752af4a98,"Notice of meetings
+
+22. Notice of the time and place of every meeting of the local
+authority shall be served on every Councillor either personally or by
+leaving the same at his usual place of residence or at his business
+address not less than twenty-four hours before the meeting:
+
+ Provided that the accidental omission to serve a notice on any
+Councillor shall not affect the validity of any meeting.
+
+
+"
+P033-EN,my-act-171-en::s23::38869,Act 171,23,en,2012-12-01,https://lom.agc.gov.my/act-detail.php?act=171&lang=BI&date=01-12-2012,e1c31acd204fa0bcac90d0b8b759b41e59d8988e039c57696a77acb546a3621c,"Meetings of local authority to be public
+
+23. All meetings of the local authority shall be open to the public and
+to representatives of the Press unless the local authority by resolution
+at the meeting otherwise decides:
+
+  Provided that this section shall not apply to any Committee of the
+local authority unless such Committee by resolution otherwise decides.
+
+
+","[""my-act-171-en::s23::38869::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,38869,39233,e1c31acd204fa0bcac90d0b8b759b41e59d8988e039c57696a77acb546a3621c,"Meetings of local authority to be public
+
+23. All meetings of the local authority shall be open to the public and
+to representatives of the Press unless the local authority by resolution
+at the meeting otherwise decides:
+
+  Provided that this section shall not apply to any Committee of the
+local authority unless such Committee by resolution otherwise decides.
+
+
+"
+P033-MS,my-act-171-ms::s22::44699,Act 171,22,ms,2012-12-01,https://lom.agc.gov.my/act-detail.php?act=171&lang=BM&date=01-12-2012,fcb73cfaa13901e8495786181258f361cccb78576e63b7e3ac63f17873a6aae5,"Notis mengenai mesyuarat
+
+22. Notis mengenai masa dan tempat bagi tiap-tiap mesyuarat pihak
+berkuasa tempatan hendaklah disampaikan kepada tiap-tiap orang
+Anggota Majlis sama ada kepadanya sendiri atau dengan
+meninggalkannya di tempat tinggalnya yang biasa atau di alamat
+
+
+
+urusannya tidak kurang daripada dua puluh empat jam sebelum
+mesyuarat itu:
+
+ Dengan syarat bahawa ketinggalan yang tidak sengaja daripada
+menyampaikan notis itu tidak akan menyentuh sahnya sesuatu
+mesyuarat.
+
+
+","[""my-act-171-ms::s22::44699::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,44699,45252,8f8fd373159e5689330990d001448707782296a643463f4d0bbc0ba23b011c18,"Notis mengenai mesyuarat
+
+22. Notis mengenai masa dan tempat bagi tiap-tiap mesyuarat pihak
+berkuasa tempatan hendaklah disampaikan kepada tiap-tiap orang
+Anggota Majlis sama ada kepadanya sendiri atau dengan
+meninggalkannya di tempat tinggalnya yang biasa atau di alamat
+                        Kerajaan Tempatan                         29
+
+urusannya tidak kurang daripada dua puluh empat jam sebelum
+mesyuarat itu:
+
+ Dengan syarat bahawa ketinggalan yang tidak sengaja daripada
+menyampaikan notis itu tidak akan menyentuh sahnya sesuatu
+mesyuarat.
+
+
+"
+P033-MS,my-act-171-ms::s23::45252,Act 171,23,ms,2012-12-01,https://lom.agc.gov.my/act-detail.php?act=171&lang=BM&date=01-12-2012,b0fa8c58fab7e45da77e4694aa87a4470b2fa05b0781c1ed8dae30fd1cd18554,"Mesyuarat pihak berkuasa tempatan hendaklah terbuka kepada
+orang ramai
+
+23. Semua mesyuarat pihak berkuasa tempatan hendaklah terbuka
+kepada orang ramai dan kepada wakil akhbar melainkan jika
+selainnya diputuskan oleh pihak berkuasa tempatan itu dengan
+ketetapan dalam mesyuarat itu:
+
+  Dengan syarat bahawa seksyen ini tidak boleh dipakai bagi mana-mana
+Jawatankuasa pihak berkuasa tempatan itu melainkan jika selainnya
+diputuskan oleh Jawatankuasa itu dengan ketetapan.
+
+
+","[""my-act-171-ms::s23::45252::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,45252,45726,b0fa8c58fab7e45da77e4694aa87a4470b2fa05b0781c1ed8dae30fd1cd18554,"Mesyuarat pihak berkuasa tempatan hendaklah terbuka kepada
+orang ramai
+
+23. Semua mesyuarat pihak berkuasa tempatan hendaklah terbuka
+kepada orang ramai dan kepada wakil akhbar melainkan jika
+selainnya diputuskan oleh pihak berkuasa tempatan itu dengan
+ketetapan dalam mesyuarat itu:
+
+  Dengan syarat bahawa seksyen ini tidak boleh dipakai bagi mana-mana
+Jawatankuasa pihak berkuasa tempatan itu melainkan jika selainnya
+diputuskan oleh Jawatankuasa itu dengan ketetapan.
+
+
+"
+P034-EN,my-act-56-en::s59::89214,Act 56,59,en,2017-11-01,https://lom.agc.gov.my/act-detail.php?act=56&lang=BI&date=01-11-2017,63ae493eb94693ce2290b3cd01872d22d68bb39cbfebc8c9533fa181aadd07c2,"Proof of facts by oral evidence
+
+59. All facts, except the contents of documents, may be proved
+by oral evidence.
+
+
+","[""my-act-56-en::s59::89214::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,89214,89330,63ae493eb94693ce2290b3cd01872d22d68bb39cbfebc8c9533fa181aadd07c2,"Proof of facts by oral evidence
+
+59. All facts, except the contents of documents, may be proved
+by oral evidence.
+
+
+"
+P034-EN,my-act-56-en::s61::90847,Act 56,61,en,2017-11-01,https://lom.agc.gov.my/act-detail.php?act=56&lang=BI&date=01-11-2017,8b3a9dfd54de9955007fd57de5a0301190fefabc7d2a60829afdbe522615aba3,"Proof of contents of documents
+
+61. The contents of documents may be proved either by primary
+or by secondary evidence.
+
+
+","[""my-act-56-en::s61::90847::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,90847,90969,8b3a9dfd54de9955007fd57de5a0301190fefabc7d2a60829afdbe522615aba3,"Proof of contents of documents
+
+61. The contents of documents may be proved either by primary
+or by secondary evidence.
+
+
+"
+P034-MS,my-act-56-ms::s59::104314,Act 56,59,ms,2017-11-01,https://lom.agc.gov.my/act-detail.php?act=56&lang=BM&date=01-11-2017,9a59a58448cf2584249217e63dae7b4f9b17aec1a412c2edb888097dbc160357,"Pembuktian fakta dengan keterangan lisan
+
+59. Segala fakta, kecuali kandungan dokumen, boleh dibuktikan
+dengan keterangan lisan.
+
+
+","[""my-act-56-ms::s59::104314::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,104314,104445,9a59a58448cf2584249217e63dae7b4f9b17aec1a412c2edb888097dbc160357,"Pembuktian fakta dengan keterangan lisan
+
+59. Segala fakta, kecuali kandungan dokumen, boleh dibuktikan
+dengan keterangan lisan.
+
+
+"
+P034-MS,my-act-56-ms::s61::106306,Act 56,61,ms,2017-11-01,https://lom.agc.gov.my/act-detail.php?act=56&lang=BM&date=01-11-2017,a281018ae36316e79b0965693f0c54fc5f6826b7200f55169ab532b6f578b38e,"Pembuktian kandungan dokumen
+
+61. Kandungan dokumen boleh dibuktikan sama ada dengan
+keterangan primer atau dengan keterangan sekunder.
+
+
+","[""my-act-56-ms::s61::106306::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,106306,106444,a281018ae36316e79b0965693f0c54fc5f6826b7200f55169ab532b6f578b38e,"Pembuktian kandungan dokumen
+
+61. Kandungan dokumen boleh dibuktikan sama ada dengan
+keterangan primer atau dengan keterangan sekunder.
+
+
+"
+P035-EN,my-act-672-en::s25::48154,Act 672,25,en,2017-11-01,https://lom.agc.gov.my/act-detail.php?act=672&lang=BI&date=01-11-2017,4269fdac21c93137b95773fe49499c5b9bc1a1a51a183197dc405cad1e546bd4,"Surrender of licence
+
+25. (1) A licensee may surrender its licence by forwarding
+the licence to the Director General with a written notice of the
+surrender of the licence.
+
+   (2) The surrender of the licence shall take effect six months
+from the date the Director General receives the licence and the
+written notice under subsection (1) or on such other date as may
+be specified by the Director General.
+
+   (3) The surrender of a licence under subsection (1) shall be
+irrevocable unless the Director General by notice in writing to
+the licensee allows the surrender to be withdrawn before the
+effective date of the surrender of the licence.
+
+
+
+","[""my-act-672-en::s25::48154::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,48154,48868,f41d2c14d49ee7449b71790a01e32ec9a3aa98fb22485437e5d4188e50f7e585,"Surrender of licence
+
+25. (1) A licensee may surrender its licence by forwarding
+the licence to the Director General with a written notice of the
+surrender of the licence.
+
+   (2) The surrender of the licence shall take effect six months
+from the date the Director General receives the licence and the
+written notice under subsection (1) or on such other date as may
+be specified by the Director General.
+
+   (3) The surrender of a licence under subsection (1) shall be
+irrevocable unless the Director General by notice in writing to
+the licensee allows the surrender to be withdrawn before the
+effective date of the surrender of the licence.
+32                      Laws of Malaysia                     Act 672
+
+"
+P035-EN,my-act-672-en::s27::51910,Act 672,27,en,2017-11-01,https://lom.agc.gov.my/act-detail.php?act=672&lang=BI&date=01-11-2017,86f146cd3511a6216c8609b122763438ce100520c10e55138236ef6ada66da88,"Effect of revocation, surrender or non-renewal of licence
+
+27. If the revocation of a licence under section 23 or a surrender
+of a licence under section 25 has taken effect or where the
+licence has not been renewed under section 26, the licensee shall
+immediately cease to provide any solid waste management services
+or operate any prescribed solid waste management facilities in
+respect of which the licence was granted.
+
+
+","[""my-act-672-en::s27::51910::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,51910,52334,86f146cd3511a6216c8609b122763438ce100520c10e55138236ef6ada66da88,"Effect of revocation, surrender or non-renewal of licence
+
+27. If the revocation of a licence under section 23 or a surrender
+of a licence under section 25 has taken effect or where the
+licence has not been renewed under section 26, the licensee shall
+immediately cease to provide any solid waste management services
+or operate any prescribed solid waste management facilities in
+respect of which the licence was granted.
+
+
+"
+P035-MS,my-act-672-ms::s25::52114,Act 672,25,ms,2017-11-01,https://lom.agc.gov.my/act-detail.php?act=672&lang=BM&date=01-11-2017,c06e2ab3fa63d02f11aa5c8112b598e2525b86b3ac41723ce9881171ffb49e08,"Penyerahan balik lesen
+
+25. (1) Pemegang lesen boleh menyerahkan balik lesennya dengan
+menghantar lesen itu kepada Ketua Pengarah dengan suatu notis
+bertulis mengenai penyerahan balik lesen itu.
+
+
+
+  (2) Penyerahan balik lesen hendaklah berkuat kuasa enam bulan
+dari tarikh Ketua Pengarah menerima lesen itu dan notis bertulis
+di bawah subseksyen (1) atau pada tarikh lain yang dinyatakan
+oleh Ketua Pengarah.
+
+  (3) Penyerahan balik lesen di bawah subseksyen (1) adalah tidak
+boleh batal melainkan jika Ketua Pengarah melalui notis secara
+bertulis kepada pemegang lesen itu membenarkan penyerahan
+balik itu ditarik balik sebelum tarikh penyerahan balik lesen itu
+berkuat kuasa.
+
+
+","[""my-act-672-ms::s25::52114::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,52114,52858,cd94c83c4ac243ac3dae5cbd2124d4673443e9d71543845fb4e4471a8c32664b,"Penyerahan balik lesen
+
+25. (1) Pemegang lesen boleh menyerahkan balik lesennya dengan
+menghantar lesen itu kepada Ketua Pengarah dengan suatu notis
+bertulis mengenai penyerahan balik lesen itu.
+34                 Undang-Undang Malaysia              Akta 672
+
+  (2) Penyerahan balik lesen hendaklah berkuat kuasa enam bulan
+dari tarikh Ketua Pengarah menerima lesen itu dan notis bertulis
+di bawah subseksyen (1) atau pada tarikh lain yang dinyatakan
+oleh Ketua Pengarah.
+
+  (3) Penyerahan balik lesen di bawah subseksyen (1) adalah tidak
+boleh batal melainkan jika Ketua Pengarah melalui notis secara
+bertulis kepada pemegang lesen itu membenarkan penyerahan
+balik itu ditarik balik sebelum tarikh penyerahan balik lesen itu
+berkuat kuasa.
+
+
+"
+P035-MS,my-act-672-ms::s27::56428,Act 672,27,ms,2017-11-01,https://lom.agc.gov.my/act-detail.php?act=672&lang=BM&date=01-11-2017,28315bf8fb674351cea0dcaa5140f29bff5841684e45a099dc8390ab0d64728b,"Kesan pembatalan, penyerahan balik atau tidak membaharui
+lesen
+
+27. Jika pembatalan suatu lesen di bawah seksyen 23 atau
+penyerahan balik suatu lesen di bawah seksyen 25 telah berkuat
+kuasa atau jika lesen itu tidak dibaharui di bawah seksyen 26,
+pemegang lesen itu hendaklah dengan serta-merta berhenti
+menyediakan apa-apa perkhidmatan pengurusan sisa pepejal atau
+mengendalikan apa-apa kemudahan sisa pepejal yang ditetapkan
+yang berkenaan dengannya lesen itu telah diberikan.
+
+
+","[""my-act-672-ms::s27::56428::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,56428,56909,28315bf8fb674351cea0dcaa5140f29bff5841684e45a099dc8390ab0d64728b,"Kesan pembatalan, penyerahan balik atau tidak membaharui
+lesen
+
+27. Jika pembatalan suatu lesen di bawah seksyen 23 atau
+penyerahan balik suatu lesen di bawah seksyen 25 telah berkuat
+kuasa atau jika lesen itu tidak dibaharui di bawah seksyen 26,
+pemegang lesen itu hendaklah dengan serta-merta berhenti
+menyediakan apa-apa perkhidmatan pengurusan sisa pepejal atau
+mengendalikan apa-apa kemudahan sisa pepejal yang ditetapkan
+yang berkenaan dengannya lesen itu telah diberikan.
+
+
+"
+P036-EN,my-act-645-en::s12::28874,Act 645,12,en,2006-06-01,https://lom.agc.gov.my/act-detail.php?act=645&lang=BI&date=01-06-2006,1e26a30af1156aa66e39e2fffa2d315f339e5e6bbc3c3fcfd4b223a28ad06c12,"Tenure of office
+
+12. Subject to section 13, a member appointed under paragraph
+10(a) or (g) shall, unless he sooner resigns or his appointment is
+sooner revoked, hold office for such period not exceeding three
+years as the Minister may determine at the time of his appointment
+and shall be eligible for reappointment.
+
+
+","[""my-act-645-en::s12::28874::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,28874,29195,1e26a30af1156aa66e39e2fffa2d315f339e5e6bbc3c3fcfd4b223a28ad06c12,"Tenure of office
+
+12. Subject to section 13, a member appointed under paragraph
+10(a) or (g) shall, unless he sooner resigns or his appointment is
+sooner revoked, hold office for such period not exceeding three
+years as the Minister may determine at the time of his appointment
+and shall be eligible for reappointment.
+
+
+"
+P036-EN,my-act-645-en::s13::29195,Act 645,13,en,2006-06-01,https://lom.agc.gov.my/act-detail.php?act=645&lang=BI&date=01-06-2006,33df02f728185c912db4a3891b03e3dd82175c22c761ee4ea086274f521aabee,"Revocation of appointment and resignation of members
+
+13. (1) The appointment of members under paragraph 10(a)
+or (g) may at any time be revoked by the Minister.
+
+  (2) A member appointed under paragraph 10(a) or (g) may at
+any time resign his office by giving fourteen days’ written notice
+addressed to the Minister.
+
+
+","[""my-act-645-en::s13::29195::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,29195,29584,1c91342c634b152a20a3d47031436e218967cda0101c81a0256fc1e8a916bf01,"Revocation of appointment and resignation of members
+
+13. (1) The appointment of members under paragraph 10(a)
+or (g) may at any time be revoked by the Minister.
+
+  (2) A member appointed under paragraph 10(a) or (g) may at
+any time resign his office by giving fourteen days’ written notice
+addressed to the Minister.
+22                      Laws of Malaysia                      ACT 645
+"
+P036-MS,my-act-645-ms::s12::31412,Act 645,12,ms,2006-06-01,https://lom.agc.gov.my/act-detail.php?act=645&lang=BM&date=01-06-2006,fd5dc720724e4f3201bebe5695d4c3b4edbbf95688cf55453b5d13a38c2045d4,"Tempoh jawatan
+
+12. Tertakluk kepada seksyen 13, anggota yang dilantik di bawah
+perenggan 10(a) atau (g) hendaklah, melainkan jika dia meletakkan
+jawatannya terlebih dahulu atau pelantikannya terlebih dahulu
+dibatalkan, memegang jawatan selama tempoh tidak melebihi tiga
+tahun sebagaimana yang ditentukan oleh Menteri pada masa
+pelantikannya dan adalah layak untuk dilantik semula.
+
+
+","[""my-act-645-ms::s12::31412::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,31412,31861,483e15d8d33ad28d38a283778658235d40f38610a5e27ef7a05c97d346273ddc,"Tempoh jawatan
+
+12. Tertakluk kepada seksyen 13, anggota yang dilantik di bawah
+perenggan 10(a) atau (g) hendaklah, melainkan jika dia meletakkan
+jawatannya terlebih dahulu atau pelantikannya terlebih dahulu
+dibatalkan, memegang jawatan selama tempoh tidak melebihi tiga
+tahun sebagaimana yang ditentukan oleh Menteri pada masa
+pelantikannya dan adalah layak untuk dilantik semula.
+                      Warisan Kebangsaan                       23
+"
+P036-MS,my-act-645-ms::s13::31861,Act 645,13,ms,2006-06-01,https://lom.agc.gov.my/act-detail.php?act=645&lang=BM&date=01-06-2006,61b1d751df66a705dd53e5310f5f23222a66e629c04b9610b5884a13b930bc0f,"Pembatalan pelantikan dan peletakan jawatan anggota
+
+13. (1) Pelantikan anggota di bawah perenggan 10(a) atau (g)
+boleh pada bila-bila masa dibatalkan oleh Menteri.
+
+  (2) Seorang anggota yang dilantik di bawah perenggan 10(a)
+atau (g) boleh pada bila-bila masa meletakkan jawatannya dengan
+memberikan empat belas hari notis bertulis yang ditujukan kepada
+Menteri.
+
+
+","[""my-act-645-ms::s13::31861::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,31861,32228,61b1d751df66a705dd53e5310f5f23222a66e629c04b9610b5884a13b930bc0f,"Pembatalan pelantikan dan peletakan jawatan anggota
+
+13. (1) Pelantikan anggota di bawah perenggan 10(a) atau (g)
+boleh pada bila-bila masa dibatalkan oleh Menteri.
+
+  (2) Seorang anggota yang dilantik di bawah perenggan 10(a)
+atau (g) boleh pada bila-bila masa meletakkan jawatannya dengan
+memberikan empat belas hari notis bertulis yang ditujukan kepada
+Menteri.
+
+
+"
+P037-EN,my-act-694-en::s58::118392,Act 694,58,en,2022-01-01,https://lom.agc.gov.my/act-detail.php?act=694&lang=BI&date=01-01-2022,8f237ad6db3260a4617a29b4df3a5bf12c2602af609cb4948bc0c61cf5ce05b4,"Prosecution of offences
+
+58. A prosecution for an offence under this Act shall not be
+instituted except by or with the consent of the Public Prosecutor.
+
+
+","[""my-act-694-en::s58::118392::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,118392,118547,8f237ad6db3260a4617a29b4df3a5bf12c2602af609cb4948bc0c61cf5ce05b4,"Prosecution of offences
+
+58. A prosecution for an offence under this Act shall not be
+instituted except by or with the consent of the Public Prosecutor.
+
+
+"
+P037-EN,my-act-694-en::s59::118547,Act 694,59,en,2022-01-01,https://lom.agc.gov.my/act-detail.php?act=694&lang=BI&date=01-01-2022,7e21a909f1f768cfdbb6108edffb87c8e21abe2404d292e942de6391ca065f34,"Jurisdiction of the Sessions Court
+
+59. Notwithstanding the provisions of the Subordinate Courts
+Act 1948 [Act 92], a prosecution for an offence under this Act
+shall be commenced in the Sessions Court.
+
+
+","[""my-act-694-en::s59::118547::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,118547,118751,7e21a909f1f768cfdbb6108edffb87c8e21abe2404d292e942de6391ca065f34,"Jurisdiction of the Sessions Court
+
+59. Notwithstanding the provisions of the Subordinate Courts
+Act 1948 [Act 92], a prosecution for an offence under this Act
+shall be commenced in the Sessions Court.
+
+
+"
+P037-MS,my-act-694-ms::s58::132185,Act 694,58,ms,2022-01-01,https://lom.agc.gov.my/act-detail.php?act=694&lang=BM&date=01-01-2022,d01ac99fdc15064ae7d94cb4367e9a0758067522bb10798d5c60e2e9c1c3938a,"Pendakwaan kesalahan
+
+58. Pendakwaan sesuatu kesalahan di bawah Akta ini tidak boleh
+dimulakan kecuali oleh atau dengan keizinan Pendakwa Raya.
+
+
+
+","[""my-act-694-ms::s58::132185::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,132185,132395,39074a0a0846f762750f2aa6e9657c5cdbb714f2db629f83be05b42f0a8c92f5,"Pendakwaan kesalahan
+
+58. Pendakwaan sesuatu kesalahan di bawah Akta ini tidak boleh
+dimulakan kecuali oleh atau dengan keizinan Pendakwa Raya.
+72                 Undang-Undang Malaysia              Akta 694
+
+"
+P037-MS,my-act-694-ms::s59::132395,Act 694,59,ms,2022-01-01,https://lom.agc.gov.my/act-detail.php?act=694&lang=BM&date=01-01-2022,04dbc05aa6d1dd4e164c1870f5425263b4b6b7217cfb69e025628a6442624a1b,"Bidang kuasa Mahkamah Sesyen
+
+59. Walau apa pun peruntukan Akta Mahkamah Rendah 1948
+[Akta 92], sesuatu pendakwaan bagi kesalahan di bawah Akta ini
+hendaklah dimulakan di Mahkamah Sesyen.
+
+
+","[""my-act-694-ms::s59::132395::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,132395,132585,04dbc05aa6d1dd4e164c1870f5425263b4b6b7217cfb69e025628a6442624a1b,"Bidang kuasa Mahkamah Sesyen
+
+59. Walau apa pun peruntukan Akta Mahkamah Rendah 1948
+[Akta 92], sesuatu pendakwaan bagi kesalahan di bawah Akta ini
+hendaklah dimulakan di Mahkamah Sesyen.
+
+
+"
+P038-EN,my-act-611-en::s22::95300,Act 611,22,en,2023-07-01,https://lom.agc.gov.my/act-detail.php?act=611&lang=BI&date=01-07-2023,60a4236f8b5348be2810c393b0f926d2b344d9c1a661de8c3f289daa56febb6d,"                        Authorization of hospitalization
+
+                        22. If the medical officer who examines a child under section 21
+                        is of the opinion that the hospitalization of the child is necessary
+                        for the purposes of medical care or treatment, a Protector or
+                        police officer may authorize the child to be hospitalized.
+
+
+","[""my-act-611-en::s22::95300::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,95300,95711,60a4236f8b5348be2810c393b0f926d2b344d9c1a661de8c3f289daa56febb6d,"                        Authorization of hospitalization
+
+                        22. If the medical officer who examines a child under section 21
+                        is of the opinion that the hospitalization of the child is necessary
+                        for the purposes of medical care or treatment, a Protector or
+                        police officer may authorize the child to be hospitalized.
+
+
+"
+P038-EN,my-act-611-en::s23::95711,Act 611,23,en,2023-07-01,https://lom.agc.gov.my/act-detail.php?act=611&lang=BI&date=01-07-2023,8d668edfc79728e52ad2b1cbc49c8e213166e9b44c214b1fd794a46a1b913dcb,"                        Control over hospitalized children
+
+                        23. If a child is hospitalized under section 22, the Director
+                        General shall have the like control over, and responsibility for
+                        the maintenance of, that child as a person in charge of a place
+                        of safety would have had if the child had been placed in that
+                        place of safety.
+
+
+","[""my-act-611-en::s23::95711::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,95711,96163,8d668edfc79728e52ad2b1cbc49c8e213166e9b44c214b1fd794a46a1b913dcb,"                        Control over hospitalized children
+
+                        23. If a child is hospitalized under section 22, the Director
+                        General shall have the like control over, and responsibility for
+                        the maintenance of, that child as a person in charge of a place
+                        of safety would have had if the child had been placed in that
+                        place of safety.
+
+
+"
+P038-MS,my-act-611-ms::s22::107351,Act 611,22,ms,2023-07-01,https://lom.agc.gov.my/act-detail.php?act=611&lang=BM&date=01-07-2023,555550501b11c586fdd76ada42e153e36ec56253816e6d9706e4f95b7ed8e101,"                        Kebenaran untuk dimasukkan ke hospital
+
+                        22. Jika pegawai perubatan yang memeriksa seseorang
+                        kanak-kanak di bawah seksyen 21 berpendapat bahawa kanak-kanak
+                        itu perlu dimasukkan ke hospital bagi maksud pemeliharaan atau
+                        rawatan perubatan, seseorang Pelindung atau pegawai polis boleh
+                        membenarkan kanak-kanak itu dimasukkan ke hospital.
+
+
+","[""my-act-611-ms::s22::107351::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,107351,107831,555550501b11c586fdd76ada42e153e36ec56253816e6d9706e4f95b7ed8e101,"                        Kebenaran untuk dimasukkan ke hospital
+
+                        22. Jika pegawai perubatan yang memeriksa seseorang
+                        kanak-kanak di bawah seksyen 21 berpendapat bahawa kanak-kanak
+                        itu perlu dimasukkan ke hospital bagi maksud pemeliharaan atau
+                        rawatan perubatan, seseorang Pelindung atau pegawai polis boleh
+                        membenarkan kanak-kanak itu dimasukkan ke hospital.
+
+
+"
+P038-MS,my-act-611-ms::s23::107831,Act 611,23,ms,2023-07-01,https://lom.agc.gov.my/act-detail.php?act=611&lang=BM&date=01-07-2023,d9d3e0554b4f52ea1132e06208b18c4939eef0ef496607bc0286dd4a672dab9f,"                        Kawalan ke atas kanak-kanak yang dimasukkan ke hospital
+
+                        23. Jika seseorang kanak-kanak dimasukkan ke hospital di bawah
+                        seksyen 22, Ketua Pengarah hendaklah mempunyai kawalan
+                        ke atas, dan tanggungjawab bagi penyenggaraan, kanak-kanak
+                        itu sama seperti yang dipunyai oleh orang yang menjaga sesuatu
+                        tempat selamat jika kanak-kanak itu telah diletakkan di tempat
+                        selamat itu.
+
+
+","[""my-act-611-ms::s23::107831::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,107831,108374,d9d3e0554b4f52ea1132e06208b18c4939eef0ef496607bc0286dd4a672dab9f,"                        Kawalan ke atas kanak-kanak yang dimasukkan ke hospital
+
+                        23. Jika seseorang kanak-kanak dimasukkan ke hospital di bawah
+                        seksyen 22, Ketua Pengarah hendaklah mempunyai kawalan
+                        ke atas, dan tanggungjawab bagi penyenggaraan, kanak-kanak
+                        itu sama seperti yang dipunyai oleh orang yang menjaga sesuatu
+                        tempat selamat jika kanak-kanak itu telah diletakkan di tempat
+                        selamat itu.
+
+
+"
+P039-EN,my-act-800-en::s27::32503,Act 800,27,en,2022-09-01,https://lom.agc.gov.my/act-detail.php?act=800&lang=BI&date=01-09-2022,a0eef8fed371fa5ef6132d9f363fa37f344356d6f5f8e6de2b91da4572494280,"Claim for benefits
+
+27. Every claim for benefits under this Act shall be submitted in such
+manner to the Organization with such evidence in support of the claim
+as prescribed.
+
+
+
+
+","[""my-act-800-en::s27::32503::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,32503,32751,54090a52c825a377c3466eab27a1df237638b3334ca7c4e73e30334c961fac7c,"Claim for benefits
+
+27. Every claim for benefits under this Act shall be submitted in such
+manner to the Organization with such evidence in support of the claim
+as prescribed.
+26                     Laws of Malaysia                      ACT 800
+
+
+"
+P039-EN,my-act-800-en::s20::28271,Act 800,20,en,2022-09-01,https://lom.agc.gov.my/act-detail.php?act=800&lang=BI&date=01-09-2022,a8ba7f5326aa16e2d6feb6b0b3be370c20203ae364653efef8f2c9fbc9687d23,"Payment of contributions
+
+20. (1) A contribution shall be paid in respect of an employee
+registered under section 16 or deemed to have been registered under
+section 17 every month for the wages payable to the employee for that
+month within such period and in such manner as prescribed.
+
+ (2) The contributions payable in respect of an employee shall cease
+when the employee attains the minimum retirement age.
+
+
+","[""my-act-800-en::s20::28271::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,28271,28683,a8ba7f5326aa16e2d6feb6b0b3be370c20203ae364653efef8f2c9fbc9687d23,"Payment of contributions
+
+20. (1) A contribution shall be paid in respect of an employee
+registered under section 16 or deemed to have been registered under
+section 17 every month for the wages payable to the employee for that
+month within such period and in such manner as prescribed.
+
+ (2) The contributions payable in respect of an employee shall cease
+when the employee attains the minimum retirement age.
+
+
+"
+P039-MS,my-act-800-ms::s27::35525,Act 800,27,ms,2022-09-01,https://lom.agc.gov.my/act-detail.php?act=800&lang=BM&date=01-09-2022,377d1bd8530d84867ee4fa58ea4c73cbb7dbc104f5fe42e6078f1cff20d179ad,"Tuntutan bagi faedah
+
+27. Tiap-tiap tuntutan bagi faedah di bawah Akta ini hendaklah
+dikemukakan mengikut apa-apa cara kepada Pertubuhan dengan apa-
+apa keterangan bagi menyokong tuntutan itu sebagaimana yang
+ditetapkan.
+
+
+","[""my-act-800-ms::s27::35525::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,35525,35748,377d1bd8530d84867ee4fa58ea4c73cbb7dbc104f5fe42e6078f1cff20d179ad,"Tuntutan bagi faedah
+
+27. Tiap-tiap tuntutan bagi faedah di bawah Akta ini hendaklah
+dikemukakan mengikut apa-apa cara kepada Pertubuhan dengan apa-
+apa keterangan bagi menyokong tuntutan itu sebagaimana yang
+ditetapkan.
+
+
+"
+P039-MS,my-act-800-ms::s20::30850,Act 800,20,ms,2022-09-01,https://lom.agc.gov.my/act-detail.php?act=800&lang=BM&date=01-09-2022,d9c9b2fdfc8e7472d42c0a806a7289ceb1bf3e027212666524e343f2a0742851,"Bayaran caruman
+
+20. (1) Caruman hendaklah dibayar berkenaan dengan seseorang
+pekerja yang didaftarkan di bawah seksyen 16 atau disifatkan telah
+didaftarkan di bawah seksyen 17 tiap-tiap bulan bagi gaji yang kena
+dibayar kepada pekerja bagi bulan itu dalam apa-apa tempoh dan
+mengikut apa-apa cara sebagaimana yang ditetapkan.
+
+  (2) Caruman yang kena dibayar berkenaan dengan seseorang
+pekerja hendaklah terhenti apabila pekerja itu mencapai umur
+persaraan minimum.
+
+
+","[""my-act-800-ms::s20::30850::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,30850,31319,d9c9b2fdfc8e7472d42c0a806a7289ceb1bf3e027212666524e343f2a0742851,"Bayaran caruman
+
+20. (1) Caruman hendaklah dibayar berkenaan dengan seseorang
+pekerja yang didaftarkan di bawah seksyen 16 atau disifatkan telah
+didaftarkan di bawah seksyen 17 tiap-tiap bulan bagi gaji yang kena
+dibayar kepada pekerja bagi bulan itu dalam apa-apa tempoh dan
+mengikut apa-apa cara sebagaimana yang ditetapkan.
+
+  (2) Caruman yang kena dibayar berkenaan dengan seseorang
+pekerja hendaklah terhenti apabila pekerja itu mencapai umur
+persaraan minimum.
+
+
+"
+P040-EN,my-act-852-en::s41::60255,Act 852,41,en,2024-02-02,https://lom.agc.gov.my/act-detail.php?act=852&lang=BI&date=02-02-2024,e6b41524eef10ef1a5f4964fb7c83b97f8c275461873a9f321378e11653f85bb,"Prosecution
+
+41. No prosecution for or in relation to any offence under this
+Act or any regulations made under this Act shall be instituted
+except by or with the written consent of the Public Prosecutor.
+
+
+","[""my-act-852-en::s41::60255::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,60255,60461,e6b41524eef10ef1a5f4964fb7c83b97f8c275461873a9f321378e11653f85bb,"Prosecution
+
+41. No prosecution for or in relation to any offence under this
+Act or any regulations made under this Act shall be instituted
+except by or with the written consent of the Public Prosecutor.
+
+
+"
+P040-EN,my-act-852-en::s43::60993,Act 852,43,en,2024-02-02,https://lom.agc.gov.my/act-detail.php?act=852&lang=BI&date=02-02-2024,ef0493ecba0724fa4fe5cd68023d4b7a54c9935948b29cc32734021ea2a985d0,"Jurisdiction to try offences
+
+43. Notwithstanding any written law to the contrary, a court of
+a First Class Magistrate shall have jurisdiction to try any offence
+under this Act and to impose punishment under this Act for any
+such offence.
+
+
+
+","[""my-act-852-en::s43::60993::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,60993,61302,08a3212c30d4215011d920822ebdd35043a7d9210eccd3cd3abe3236f44bc864,"Jurisdiction to try offences
+
+43. Notwithstanding any written law to the contrary, a court of
+a First Class Magistrate shall have jurisdiction to try any offence
+under this Act and to impose punishment under this Act for any
+such offence.
+38                       Laws of Malaysia                   Act 852
+
+"
+P040-MS,my-act-852-ms::s41::65464,Act 852,41,ms,2024-02-02,https://lom.agc.gov.my/act-detail.php?act=852&lang=BM&date=02-02-2024,d7665da4bd90af49c411a9b718eb5c969bbbf8890d30e9754fdf5e989beb6cb2,"Pendakwaan
+
+41. Tiada pendakwaan bagi atau berhubung dengan apa-apa
+kesalahan di bawah Akta ini atau mana-mana peraturan-peraturan
+yang dibuat di bawah Akta ini boleh dimulakan kecuali oleh atau
+dengan keizinan bertulis Pendakwa Raya.
+
+
+
+","[""my-act-852-ms::s41::65464::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,65464,65765,7e9143dbd48f69d8355273d7f8b5310b522d7148c8803302c8d9e60743289a00,"Pendakwaan
+
+41. Tiada pendakwaan bagi atau berhubung dengan apa-apa
+kesalahan di bawah Akta ini atau mana-mana peraturan-peraturan
+yang dibuat di bawah Akta ini boleh dimulakan kecuali oleh atau
+dengan keizinan bertulis Pendakwa Raya.
+40                 Undang-Undang Malaysia              Akta 852
+
+"
+P040-MS,my-act-852-ms::s43::66399,Act 852,43,ms,2024-02-02,https://lom.agc.gov.my/act-detail.php?act=852&lang=BM&date=02-02-2024,abe7a40c4029c019717112171c3b7d25bbc15bf98483a889514970d38f1c6af9,"Bidang kuasa untuk membicarakan kesalahan
+
+43. Walau apa pun apa-apa undang-undang bertulis yang berlawanan,
+mahkamah Majistret Kelas Pertama hendaklah mempunyai bidang
+kuasa untuk membicarakan apa-apa kesalahan di bawah Akta
+ini dan mengenakan hukuman bagi apa-apa kesalahan di bawah
+Akta ini.
+
+
+","[""my-act-852-ms::s43::66399::part1""]",CORPUS_TEXT_ONLY,PARTIAL_OR_UNRESOLVED,66399,66696,abe7a40c4029c019717112171c3b7d25bbc15bf98483a889514970d38f1c6af9,"Bidang kuasa untuk membicarakan kesalahan
+
+43. Walau apa pun apa-apa undang-undang bertulis yang berlawanan,
+mahkamah Majistret Kelas Pertama hendaklah mempunyai bidang
+kuasa untuk membicarakan apa-apa kesalahan di bawah Akta
+ini dan mengenakan hukuman bagi apa-apa kesalahan di bawah
+Akta ini.
+
+
+"
