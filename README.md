@@ -61,7 +61,7 @@ Never write the token inside a notebook or upload the token to GitHub.
 
 ## How to run
 
-### Data processing and retrieval
+### 1. Data processing and retrieval (optional)
 
 These notebooks are only needed to reproduce the corpus and the search index. Run them in this order:
 
@@ -77,7 +77,9 @@ Use the ZIP files provided. A newly created ZIP file may fail the file check, ev
 
 `Dataset/04_evaluation/test_questions.csv` and `reference_evidence.csv` contain the reference answers. These files are for evaluation only and must not be given to the language models.
 
-### 04_LLM_RAG.ipynb
+### 2. Model comparison
+
+Notebook: `Code/04_LLM_RAG.ipynb`
 
 1. In Section 4, set `ACTIVE_MODEL` to `'qwen'` or `'sealion'`.
 2. Select **Runtime > Run all**.
@@ -91,7 +93,9 @@ Results are saved in `Results/05_LLM_Generation/`:
 | `qwen_development.csv`, `sealion_development.csv` | Answers for the 12 development questions |
 | `computational_metrics.csv` | Speed and memory usage of both models |
 
-### 05_Live_RAG.ipynb
+### 3. Live question answering
+
+Notebook: `Code/05_Live_RAG.ipynb`
 
 Select **Runtime > Run all**, then ask a question:
 
