@@ -125,8 +125,8 @@ print(result['answer'])
 
 ## Team
 
-| Member | Responsibility |
-|---|---|
-| Batrisyia Balqis binti Begurdy | Data preparation and retrieval |
-| Jacqueline Nicole James | Language models and RAG integration |
-| Nur Allyssa binti Roslan Sah | Answer evaluation and application |
+| Name | Matric No. | Responsibility |
+|---|---|---|
+| Batrisyia Balqis binti Begurdy | BI23110284 | Data preparation and retrieval |
+| Jacqueline Nicole James | BI23110387 | Language models and RAG integration |
+| Nur Allyssa binti Roslan Sah | BI23110337 | Answer evaluation and application |
