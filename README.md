@@ -18,7 +18,7 @@ KD04403 Natural Language Processing group project, Universiti Malaysia Sabah.
 
 | Stage | File | Purpose |
 |---|---|---|
-| Data processing and retrieval | See [README_Member1.md](README_Member1.md) | Prepares the legal sections, builds the search index and evaluates retrieval |
+| Data processing and retrieval | `Code/01_Data_Acquisition_EDA.ipynb`, `Code/02_Preprocessing/`, `Code/03_Embedding_Retrieval/` | Prepares the legal sections, builds the search index and evaluates retrieval |
 | Model comparison | `Code/04_LLM_RAG.ipynb` | Runs both models on the same 100 test questions and records the answers, citations, speed and memory usage |
 | Live question answering | `Code/05_Live_RAG.ipynb` | Connects the search to both models and answers new questions through `ask()` |
 
@@ -57,7 +57,25 @@ Three files are too large for the repository. Download them from the [Releases p
 
 The first code cell installs the required libraries. A dependency warning about `datasets` may appear and can be ignored.
 
+Never write the token inside a notebook or upload the token to GitHub.
+
 ## How to run
+
+### Data processing and retrieval
+
+These notebooks are only needed to reproduce the corpus and the search index. Run them in this order:
+
+| Notebook, inside `Code/` | Runtime | Input |
+|---|---|---|
+| `01_Data_Acquisition_EDA.ipynb` | CPU | Dataset from Hugging Face |
+| `02_Preprocessing/01_Reconstruct_and_Screen.ipynb` | CPU | Dataset from Hugging Face |
+| `02_Preprocessing/02_Source_Integrity_Audit.ipynb` | CPU | `helaws_stage07_results.zip` |
+| `03_Embedding_Retrieval/01_Build_Index_and_Development_Check.ipynb` | T4 GPU | `helaws_stage07_results.zip` |
+| `03_Embedding_Retrieval/02_Formal_Retrieval_Evaluation.ipynb` | CPU or GPU | `helaws_stage08_retrieval_artifacts.zip` and `Dataset/05_run_inputs/run_inputs.zip` |
+
+Use the ZIP files provided. A newly created ZIP file may fail the file check, even when the contents are the same. The notebooks were reorganised after the original runs and have not been rerun from start to end, so the saved outputs come from the original runs.
+
+`Dataset/04_evaluation/test_questions.csv` and `reference_evidence.csv` contain the reference answers. These files are for evaluation only and must not be given to the language models.
 
 ### 04_LLM_RAG.ipynb
 
