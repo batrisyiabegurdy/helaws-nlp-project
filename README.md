@@ -21,6 +21,8 @@ KD04403 Natural Language Processing group project, Universiti Malaysia Sabah.
 | Data processing and retrieval | `Code/01_Data_Acquisition_EDA.ipynb`, `Code/02_Preprocessing/`, `Code/03_Embedding_Retrieval/` | Prepares the legal sections, builds the search index and evaluates retrieval |
 | Model comparison | `Code/04_LLM_RAG.ipynb` | Runs both models on the same 100 test questions and records the answers, citations, speed and memory usage |
 | Live question answering | `Code/05_Live_RAG.ipynb` | Connects the search to both models and answers new questions through `ask()` |
+| Answer evaluation | `Code/06_Evaluation/06_Answer_Evaluation.ipynb`, `Code/06_Evaluation/09_Claude_Judge_Results.ipynb` | Scores the answers with automatic metrics and summarises the AI judge scores |
+| Application | `Code/07_Application/10_helaws_App.ipynb` | Runs the HeLaws web application |
 
 Saved outputs are included in the notebooks, so a rerun is not required to view the results.
 
@@ -46,7 +48,7 @@ Three files are too large for the repository. Download them from the [Releases p
 |---|---|---|
 | `pinned_full_law_texts.jsonl.gz` | `Dataset/01_source/` | Data processing |
 | `helaws_stage07_results.zip` | `Dataset/02_preprocessing/` | Data processing |
-| `helaws_stage08_retrieval_artifacts.zip` | `Dataset/03_retrieval/` | Retrieval and notebook 05 |
+| `helaws_stage08_retrieval_artifacts.zip` | `Dataset/03_retrieval/` | Retrieval, live question answering and the application |
 
 Create the `01_source` and `02_preprocessing` folders if they do not exist.
 
@@ -114,6 +116,38 @@ print(result['answer'])
 
 `ask()` returns the answer, the sources, the citation status, the model name and the time taken in seconds.
 
+### 4. Answer evaluation
+
+Notebooks: `Code/06_Evaluation/06_Answer_Evaluation.ipynb`, then `Code/06_Evaluation/09_Claude_Judge_Results.ipynb`
+
+These notebooks read files from two extra folders in Google Drive. Before running, copy these files:
+
+| Copy this file | Into this folder, inside `MyDrive/HeLaws/` |
+|---|---|
+| `Results/05_LLM_Generation/qwen_predictions.csv` | `Member2/` |
+| `Results/05_LLM_Generation/sealion_predictions.csv` | `Member2/` |
+| `Results/06_Answer_Evaluation/claude_judge_scores.csv` | `Member3/Results/` |
+
+1. Run `06_Answer_Evaluation.ipynb` first. A T4 GPU makes this notebook faster but is not required.
+2. Run `09_Claude_Judge_Results.ipynb`. No GPU is needed.
+
+The final scores are available in `Results/06_Answer_Evaluation/`. The AI judge scores were given by Claude Opus 5.6 and are not human scores.
+
+### 5. HeLaws application
+
+Notebook: `Code/07_Application/10_helaws_App.ipynb`
+
+1. Select the T4 GPU and add `HF_TOKEN` to Colab Secrets, as described in Installation.
+2. Select **Runtime > Run all**.
+3. Open the `gradio.live` link shown under the last cell.
+4. Choose a language and a model, then type a question or select a sample question.
+
+The link works only while the notebook is running, and a new link is created each time. If the GPU runs out of memory, keep only one model in `LOAD` (Section 3), restart the session and run all cells again.
+
+## Demonstration
+
+A demonstration video (`HeLaws_Demo.mp4`) and screenshots of the application are available in [Results/07_App_Demo](Results/07_App_Demo).
+
 ## Main settings
 
 | Setting | Value |
@@ -128,7 +162,7 @@ print(result['answer'])
 ## Team
 
 | Name | Responsibility |
-|---|---|---|
+|---|---|
 | Batrisyia Balqis binti Begurdy | Answer evaluation and application |
 | Jacqueline Nicole James | Language models and RAG integration |
 | Nur Allyssa binti Roslan Sah | Data preparation and retrieval |
