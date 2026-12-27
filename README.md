@@ -127,7 +127,7 @@ print(result['answer'])
 
 ## Team
 
-| Name | Matric No. | Responsibility |
+| Name | Responsibility |
 |---|---|---|
 | Batrisyia Balqis binti Begurdy | Answer evaluation and application |
 | Jacqueline Nicole James | Language models and RAG integration |
