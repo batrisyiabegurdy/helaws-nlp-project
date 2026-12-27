@@ -48,6 +48,8 @@ Three files are too large for the repository. Download them from the [Releases p
 | `helaws_stage07_results.zip` | `Dataset/02_preprocessing/` | Data processing |
 | `helaws_stage08_retrieval_artifacts.zip` | `Dataset/03_retrieval/` | Retrieval and notebook 05 |
 
+Create the `01_source` and `02_preprocessing` folders if they do not exist.
+
 ## Installation
 
 1. Download this repository and the three release files, then place everything in a Google Drive folder named `HeLaws`. Keep the same folder structure.
