@@ -129,6 +129,6 @@ print(result['answer'])
 
 | Name | Matric No. | Responsibility |
 |---|---|---|
-| Batrisyia Balqis binti Begurdy | BI23110284 | Answer evaluation and application |
-| Jacqueline Nicole James | BI23110387 | Language models and RAG integration |
-| Nur Allyssa binti Roslan Sah | BI23110337 | Data preparation and retrieval |
+| Batrisyia Balqis binti Begurdy | Answer evaluation and application |
+| Jacqueline Nicole James | Language models and RAG integration |
+| Nur Allyssa binti Roslan Sah | Data preparation and retrieval |
