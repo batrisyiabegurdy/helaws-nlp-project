@@ -1,0 +1,5 @@
+﻿,,correct refusals,wrong refusals,missed refusals,precision,recall,f1,decision accuracy
+Qwen3 4B,Without RAG,13.0,2.0,7.0,0.8666666666666667,0.65,0.7428571428571429,0.91
+Qwen3 4B,With RAG,15.0,1.0,5.0,0.9375,0.75,0.8333333333333334,0.94
+SEA-LION v3 9B,Without RAG,10.0,0.0,10.0,1.0,0.5,0.6666666666666666,0.9
+SEA-LION v3 9B,With RAG,15.0,1.0,5.0,0.9375,0.75,0.8333333333333334,0.94

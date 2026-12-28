@@ -1,0 +1,17 @@
+﻿model,question_type,system,Fully correct,Correctness
+qwen,factual,With RAG,0.9666666666666667,0.9666666666666667
+qwen,factual,Without RAG,0.0,0.11666666666666667
+qwen,multi_section,With RAG,0.4,0.675
+qwen,multi_section,Without RAG,0.0,0.175
+qwen,scenario,With RAG,0.8666666666666667,0.9333333333333333
+qwen,scenario,Without RAG,0.2,0.38333333333333336
+qwen,unanswerable,With RAG,0.75,0.75
+qwen,unanswerable,Without RAG,0.65,0.65
+sealion,factual,With RAG,1.0,1.0
+sealion,factual,Without RAG,0.23333333333333334,0.3333333333333333
+sealion,multi_section,With RAG,0.7,0.8
+sealion,multi_section,Without RAG,0.1,0.35
+sealion,scenario,With RAG,0.9333333333333333,0.9666666666666667
+sealion,scenario,Without RAG,0.26666666666666666,0.4666666666666667
+sealion,unanswerable,With RAG,0.75,0.75
+sealion,unanswerable,Without RAG,0.5,0.5

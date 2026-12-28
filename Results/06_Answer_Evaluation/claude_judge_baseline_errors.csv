@@ -1,0 +1,5 @@
+﻿error_type,qwen,sealion
+Missing condition,5,14
+Should have refused,7,10
+Unsupported claim,12,5
+Wrong fact or number,55,44

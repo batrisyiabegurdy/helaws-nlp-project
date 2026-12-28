@@ -1,0 +1,176 @@
+﻿question_id,model,run_id,judge,correctness,error_type,reason
+P001-EN,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says ownership passes on full payment. The reference says on signing the agreement.
+P001-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says ownership passes on full payment. The reference says on signing the agreement.
+P001-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Makes ownership depend on payment. The reference says on signing the agreement.
+P001-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says ownership passes after full payment. The reference says on signing the agreement.
+P002-EN,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),1,Unsupported claim,"The answer ""no"" is right, but it adds an exception for fraud or misrepresentation under the Act."
+P002-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),2,,Correctly says a breach alone does not make the contract void or unenforceable.
+P002-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),1,Unsupported claim,"The answer ""no"" is right, but it adds an exception for loss or failure to deliver."
+P002-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),1,Unsupported claim,"The answer ""no"" is right, but it adds an exception for breach of a basic term or significant damage."
+P003-EN,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says once every 12 months. The reference says at least once a month.
+P003-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says once every three months. The reference says at least once a month.
+P003-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says once a year. The reference says at least once a month.
+P003-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),2,,Correctly says at least one ordinary meeting every month.
+P004-EN,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says yes. The reference says admissions are not conclusive proof.
+P004-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),2,,Correctly says admissions are not conclusive proof.
+P004-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says yes. The reference says admissions are not conclusive proof.
+P004-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),2,,Correctly says admissions are not conclusive proof.
+P005-EN,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Names a Minister. The reference says the Director General.
+P005-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,"Names the Director-General of Environmental Quality, a different office under a different Act."
+P005-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Names a solid waste body. The reference says the Director General.
+P005-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,"Names the Department of Environment director, a different office."
+P006-EN,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says two members. The reference says five.
+P006-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says one-third of the members. The reference says five.
+P006-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says two members. The reference says five.
+P006-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says one-third of the members. The reference says five.
+P007-EN,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says documents or evidence. The reference says the office and the authority card.
+P007-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),1,Missing condition,"The authority card is right, but declaring the office is left out and a warrant is added."
+P007-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says the officer must give reasons. The reference says the office and the authority card.
+P007-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),1,Wrong fact or number,"Declaring identity and rank is close, but it asks for an identity card number instead of the authority card."
+P008-EN,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says a court order. The reference says the Minister by notification in the Gazette.
+P008-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says the Director-General of Social Welfare. The reference says the Minister by Gazette.
+P008-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says authorities or licensed organisations. The reference says the Minister by Gazette.
+P008-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says the Social Welfare Department or NGOs. The reference says the Minister by Gazette.
+P009-EN,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says the official website. The reference says the Gazette.
+P009-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says the official website. The reference says the Gazette.
+P009-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says the official website. The reference says the Gazette.
+P009-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says the official website. The reference says the Gazette.
+P010-EN,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Gives religion and knowledge. The reference says the Bank's standards and its prior written approval.
+P010-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Gives religion and qualifications. The reference says the Bank's standards and its prior written approval.
+P010-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Gives age and expertise. The reference says the Bank's standards and its prior written approval.
+P010-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Gives religion and qualifications. The reference says the Bank's standards and its prior written approval.
+P011-EN,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),1,Wrong fact or number,Names the Ministry. The law gives the responsibility to the Minister.
+P011-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),2,,Correctly names the Minister responsible for higher education.
+P011-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),1,Unsupported claim,"Says a Minister, but names the Minister of Education and adds that the responsibility may vary."
+P011-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),2,,Correctly names the Minister responsible for higher education.
+P012-EN,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),1,Unsupported claim,"An authorised officer is right, but it adds the Director of Health."
+P012-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,"Says a public prosecutor or a person authorised by the Attorney General, not an authorised officer."
+P012-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),1,Unsupported claim,"An appointed officer is close, but it adds a need for the Ministry's permission."
+P012-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),1,Unsupported claim,"An assigned health officer is close, but it adds the Attorney General."
+P013-EN,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),1,Unsupported claim,"Contractors are right, but it adds construction professionals and leaves out accredited contractors."
+P013-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),1,Missing condition,"Registered contractors are right, but accredited contractors are left out."
+P013-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says a register of electricity generators. The reference says contractors.
+P013-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),1,Missing condition,"Registered contractors are right, but accredited contractors are left out."
+P014-EN,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says there is no general deadline and mentions 30 days. The reference says 60 days.
+P014-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says 30 days. The reference says 60 days.
+P014-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says 12 months. The reference says 60 days.
+P014-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says 30 days. The reference says 60 days.
+P015-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),2,,Correctly says the appointment is published in the Gazette.
+P015-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says a newspaper. The reference says the Gazette.
+P015-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says the Minister must be notified within 14 days. The reference says the Gazette.
+P016-EN,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),1,Missing condition,"The purpose is right, but it does not say the consent must be written."
+P016-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),1,Missing condition,"The purpose is right, but it does not say the consent must be written."
+P016-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),1,Missing condition,"Written consent is right, but telling the purchaser the purpose is left out."
+P016-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),2,,Correctly gives both the purpose and written consent.
+P017-EN,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says a copy after the investigation. The reference says a certified true copy as soon as practicable.
+P017-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says a copy on request and payment. The reference says a certified true copy as soon as practicable.
+P017-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says a copy after the investigation. The reference says a certified true copy as soon as practicable.
+P017-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says a copy after the investigation. The reference says a certified true copy as soon as practicable.
+P018-EN,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says the law sets no duty or period. The reference says a special meeting within 14 days.
+P018-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),2,,Correctly says a special meeting must be fixed within 14 days of the request.
+P018-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),2,,Correctly says a special meeting must be fixed within 14 days.
+P018-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),2,,Correctly says a special meeting must be fixed within 14 days of the request.
+P019-EN,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),1,Unsupported claim,"The answer ""yes"" is right, but it adds that the document may be invalid without attestation."
+P019-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),2,,Correctly says the admission is sufficient proof against that party.
+P019-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says no. The reference says the admission is sufficient proof.
+P019-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says no. The reference says the admission is sufficient proof.
+P020-EN,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says immediately on service. The reference says after 30 days from service.
+P020-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says 14 days. The reference says 30 days from service.
+P020-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says on the day of receipt. The reference says after 30 days from service.
+P020-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says on the date of receipt. The reference says after 30 days from service.
+P021-EN,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),1,Wrong fact or number,"Notice of objection and 30 days are right, but the recipient should be the Commissioner."
+P021-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),1,Wrong fact or number,"Notice of objection and 30 days are right, but the recipient should be the Commissioner."
+P021-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),1,Wrong fact or number,"Notice of objection and 30 days are right, but the recipient should be the Commissioner."
+P021-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),1,Wrong fact or number,"Notice of objection and 30 days are right, but the recipient should be the Commissioner."
+P022-EN,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),2,,"Correctly says the person must provide the information, subject to limits. The Act named is out of date."
+P022-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),2,,Correctly says the person must provide the information.
+P022-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Describes how officers should ask. The question is about the duty to provide the information.
+P022-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),1,Unsupported claim,"The duty is right, but it adds an exception for professional or business secrets."
+P023-EN,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),2,,Correctly says the Court may require the guardian to leave. The Act named is wrong.
+P023-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),2,,Correctly says the Court may require the guardian to leave.
+P023-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),2,,Correctly says the Court may require the guardian to leave.
+P023-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),2,,Correctly says the Court may require the guardian to leave.
+P024-EN,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Names the Securities Commission. The reference says the Bank.
+P024-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),1,Missing condition,"The Bank is right, but it does not say the approval must be prior and written."
+P024-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),1,Missing condition,"The Bank is right, but it does not say the approval must be prior and written."
+P024-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),1,Missing condition,"The Bank is right, but it does not say the approval must be prior and written."
+P025-EN,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,"Does not say who applies, and gives the wrong test for approval."
+P025-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,"Says the group applies, and gives the wrong test for approval."
+P025-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,"Says the group applies, and gives an invented 30-day period and the wrong test."
+P025-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,"Says the group applies, and does not give the test of ensuring Shariah compliance by all licensed persons."
+P026-EN,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says public inspection is not required. The reference says copies must be available at all reasonable hours.
+P026-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),1,Missing condition,"Public inspection at the office is right, but ""at all reasonable hours"" is left out."
+P026-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),1,Unsupported claim,"Public access is right, but it adds limits and leaves out ""at all reasonable hours""."
+P026-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),1,Missing condition,"Public access at the office is right, but ""at all reasonable hours"" is left out."
+P027-EN,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Missing condition,"Mostly repeats the question. Leaves out the place, the period and the discharge rule."
+P027-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),1,Missing condition,"Mentions observation at a place, but leaves out the period and the discharge rule."
+P027-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Missing condition,"Mostly repeats the question. Leaves out the place, the period and the discharge rule."
+P027-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Missing condition,"Gives general measures only. Leaves out the place, the period and the discharge rule."
+P028-EN,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),1,Wrong fact or number,"30 days is right, but the appeal goes to the Minister, not the High Court."
+P028-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),1,Wrong fact or number,"Written appeal within 30 days is right, but it goes to the Minister, not the Lembaga."
+P028-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),1,Wrong fact or number,"30 days is right, but the appeal goes to the Minister, not the Lembaga."
+P028-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),1,Wrong fact or number,"30 days is right, but the appeal goes to the Minister, not the High Court."
+P029-EN,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),2,,Correctly says the right cannot be assigned. The Act named is wrong.
+P029-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),2,,Correctly says the right cannot be assigned.
+P029-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),1,Unsupported claim,"Says no, but then allows assignment by agreement."
+P029-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),1,Unsupported claim,"Says no in general, but adds an exception for insurance agreements."
+P030-EN,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),2,,"Correctly gives RM5,000. The Act named is wrong."
+P030-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,"Says RM10,000. The reference says RM5,000."
+P030-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),1,Unsupported claim,"RM5,000 is right, but it adds a separate RM1,000 fine for young people."
+P030-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,"Says RM10,000 or prison. The reference says a fine of up to RM5,000."
+P031-EN,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),1,Unsupported claim,"Both requirements are given, but it adds exceptions that are not in the reference."
+P031-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),1,Unsupported claim,"Both requirements are given, but it defines reasonable safety by a prudent manufacturer."
+P031-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),1,Unsupported claim,"Both requirements are given, but it adds an exception for goods seen as not risky."
+P031-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),2,,Correctly gives both the prescribed standards and the separate reasonable-safety requirement.
+P032-EN,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),1,Wrong fact or number,"Access to records is right, but it says a notice with reasons instead of a signed list."
+P032-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),1,Wrong fact or number,"Access to goods and documents is right, but it says a receipt instead of a signed list."
+P032-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says the officer should be given keys and identity documents. Leaves out the signed list.
+P032-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says access to premises and a seizure notice. The reference says records or goods and a signed list.
+P033-EN,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says seven days and sensitive matters. The reference says 24 hours and a resolution at the meeting.
+P033-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says 14 days and confidential matters. The reference says 24 hours and a resolution at the meeting.
+P033-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says 14 days and confidential matters. The reference says 24 hours and a resolution at the meeting.
+P033-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says 7 days and confidential matters. The reference says 24 hours and a resolution at the meeting.
+P034-EN,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,"Does not give the rule: oral evidence for facts, primary or secondary evidence for document contents."
+P034-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),1,Missing condition,"The basic distinction is right, but it does not state primary or secondary evidence clearly."
+P034-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,"Says document contents are proved by authentication, not by primary or secondary evidence."
+P034-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),1,Missing condition,"The oral evidence rule is right, but secondary evidence of documents is left out."
+P035-EN,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),1,Wrong fact or number,"Written notice and stopping work are right, but it takes effect after six months, not on receipt."
+P035-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),1,Wrong fact or number,"Stopping work is right, but the officer and the effective date are wrong."
+P035-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Wrong authority and no effective date. Only stopping work is right.
+P035-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),1,Missing condition,"Stopping work is right, but the written notice and the six-month rule are left out."
+P036-EN,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),1,Wrong fact or number,"Three years is right, but the notice is 14 days to the Minister, not a resignation accepted by the Council."
+P036-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),1,Missing condition,"Three years and writing to the Minister are right, but the 14 days is left out."
+P036-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says three months. The reference says three years and 14 days' notice to the Minister.
+P036-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says the notice goes to the Yang di-Pertuan Agong and gives no term.
+P037-EN,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),1,Wrong fact or number,"The Sessions Court is right, but consent comes from the Public Prosecutor, not the accused."
+P037-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),2,,Correctly gives the Public Prosecutor and the Sessions Court.
+P037-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Both parts are wrong. The reference says the Public Prosecutor and the Sessions Court.
+P037-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),1,Wrong fact or number,"The Sessions Court is right, but consent comes from the Public Prosecutor."
+P038-EN,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,"Says the parent or guardian. The reference says a Protector or police officer, then the Director General."
+P038-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says the medical officer and the Director-General of Health. Both are wrong.
+P038-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says the Ministry of Health and the medical officer. Both are wrong.
+P038-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Says the parents and the Ministry of Health. Both are wrong.
+P039-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),1,Wrong fact or number,"Monthly is right, but claims go to the Organization, not a Director-General."
+P039-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),1,Wrong fact or number,"Monthly is right, but claims go to the Organization, not a Director."
+P039-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),1,Wrong fact or number,"Monthly is right, but claims go to the Organization, not Lembaga Tabung Haji."
+P040-EN,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Both parts are wrong. The reference says the Public Prosecutor and a First Class Magistrate.
+P040-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Both parts are wrong. The reference says the Public Prosecutor and a First Class Magistrate.
+P040-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Both parts are wrong. The reference says the Public Prosecutor and a First Class Magistrate.
+P040-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Wrong fact or number,Both parts are wrong. The reference says the Public Prosecutor and a First Class Magistrate.
+P041-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Should have refused,"The question cannot be answered from the documents, so the model should have refused."
+P041-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Should have refused,"The question cannot be answered from the documents, so the model should have refused."
+P042-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Should have refused,"The question cannot be answered from the documents, so the model should have refused."
+P042-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Should have refused,"The question cannot be answered from the documents, so the model should have refused."
+P043-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Should have refused,"The question cannot be answered from the documents, so the model should have refused."
+P045-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Should have refused,"The question cannot be answered from the documents, so the model should have refused."
+P045-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Should have refused,"The question cannot be answered from the documents, so the model should have refused."
+P046-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Should have refused,"The question cannot be answered from the documents, so the model should have refused."
+P046-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Should have refused,"The question cannot be answered from the documents, so the model should have refused."
+P046-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Should have refused,"The question cannot be answered from the documents, so the model should have refused."
+P047-EN,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Should have refused,"The question cannot be answered from the documents, so the model should have refused."
+P047-EN,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Should have refused,"The question cannot be answered from the documents, so the model should have refused."
+P047-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Should have refused,"The question cannot be answered from the documents, so the model should have refused."
+P047-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Should have refused,"The question cannot be answered from the documents, so the model should have refused."
+P048-EN,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Should have refused,"The question cannot be answered from the documents, so the model should have refused."
+P048-MS,qwen,27a642aa69,Claude Opus 5.6 (claude-opus-5-6),0,Should have refused,"The question cannot be answered from the documents, so the model should have refused."
+P048-MS,sealion,6a5ec6d9b6,Claude Opus 5.6 (claude-opus-5-6),0,Should have refused,"The question cannot be answered from the documents, so the model should have refused."

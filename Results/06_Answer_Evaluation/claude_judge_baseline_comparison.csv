@@ -1,0 +1,5 @@
+﻿model,metric,Without RAG,With RAG,gain,95% low,95% high,clear difference
+Qwen3 4B,Fully correct,0.19,0.78,0.59,0.44,0.73,True
+Qwen3 4B,Correctness,0.315,0.855,0.54,0.41,0.66,True
+SEA-LION v3 9B,Fully correct,0.27,0.87,0.6,0.45,0.73,True
+SEA-LION v3 9B,Correctness,0.41,0.9,0.49,0.355,0.615,True

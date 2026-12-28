@@ -1,0 +1,9 @@
+﻿model,language,system,Fully correct,Correctness
+qwen,en,With RAG,0.82,0.89
+qwen,en,Without RAG,0.24,0.37
+qwen,ms,With RAG,0.74,0.82
+qwen,ms,Without RAG,0.14,0.26
+sealion,en,With RAG,0.86,0.89
+sealion,en,Without RAG,0.32,0.46
+sealion,ms,With RAG,0.88,0.91
+sealion,ms,Without RAG,0.22,0.36
