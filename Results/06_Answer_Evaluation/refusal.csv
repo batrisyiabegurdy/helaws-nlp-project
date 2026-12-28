@@ -1,3 +1,0 @@
-﻿,correct refusals,wrong refusals,missed refusals,precision,recall,f1,decision accuracy
-qwen,15.0,1.0,5.0,0.9375,0.75,0.8333333333333334,0.94
-sealion,15.0,1.0,5.0,0.9375,0.75,0.8333333333333334,0.94
