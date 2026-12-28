@@ -21,7 +21,7 @@ KD04403 Natural Language Processing group project, Universiti Malaysia Sabah.
 | Data processing and retrieval | `Code/01_Data_Acquisition_EDA.ipynb`, `Code/02_Preprocessing/`, `Code/03_Embedding_Retrieval/` | Prepares the legal sections, builds the search index and evaluates retrieval |
 | Model comparison | `Code/04_LLM_RAG.ipynb` | Runs both models on the same 100 test questions and records the answers, citations, speed and memory usage |
 | Live question answering | `Code/05_Live_RAG.ipynb` | Connects the search to both models and answers new questions through `ask()` |
-| Answer evaluation | `Code/06_Evaluation/06_Answer_Evaluation.ipynb`, `Code/06_Evaluation/09_Claude_Judge_Results.ipynb` | Scores the answers with automatic metrics and summarises the AI judge scores |
+| Answer evaluation | `Code/06_Evaluation/06_Answer_Evaluation.ipynb`, `Code/06_Evaluation/09_Claude_Judge_Results.ipynb` | Scores the answers with automatic metrics, summarises the AI judge scores, and compares the results with the baseline |
 | Application | `Code/07_Application/10_helaws_App.ipynb` | Runs the HeLaws web application |
 
 Saved outputs are included in the notebooks, so a rerun is not required to view the results.
@@ -126,12 +126,12 @@ These notebooks read files from two extra folders in Google Drive. Before runnin
 |---|---|
 | `Results/05_LLM_Generation/qwen_predictions.csv` | `Member2/` |
 | `Results/05_LLM_Generation/sealion_predictions.csv` | `Member2/` |
-| `Results/06_Answer_Evaluation/claude_judge_scores.csv` | `Member3/Results/` |
+| `Results/06_Answer_Evaluation/claude_judge_baseline_scores.csv` | `Member3/Results/` |
 
 1. Run `06_Answer_Evaluation.ipynb` first. A T4 GPU makes this notebook faster but is not required.
 2. Run `09_Claude_Judge_Results.ipynb`. No GPU is needed.
 
-The final scores are available in `Results/06_Answer_Evaluation/`. The AI judge scores were given by Claude Opus 5.6 and are not human scores.
+The final scores are available in `Results/06_Answer_Evaluation/`. Files with `baseline` in the name compare the answers with and without RAG. The AI judge scores were given by Claude Opus 5.6 and are not human scores. The baseline answers were marked for correctness only, and the model and system names were not hidden during that marking.
 
 ### 5. HeLaws application
 
