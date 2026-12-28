@@ -1,0 +1,5 @@
+Model,System,Token F1,ROUGE-L F1,"Refused, answerable (80)","Refused, unanswerable (20)"
+qwen,Without RAG,0.218,0.176,2,13
+qwen,With RAG,0.43,0.362,1,15
+sealion,Without RAG,0.281,0.23,0,10
+sealion,With RAG,0.502,0.445,1,15
