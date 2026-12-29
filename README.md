@@ -14,12 +14,22 @@ KD04403 Natural Language Processing group project, Universiti Malaysia Sabah.
 4. Qwen or SEA-LION writes an answer, or refuses if the sections do not contain the answer.
 5. The cited letters are checked, and the answer is returned with the Act, section, document version and source link.
 
+## Repository structure
+
+| Folder | Content |
+|---|---|
+| `Code/` | Notebooks, numbered in order of use, and Python scripts |
+| `Dataset/` | Test questions, reference answers and retrieval files. Three larger files are on the Releases page |
+| `Results/` | Saved results, charts, application screenshots and the demonstration video |
+| `Appendix/` | Earlier data processing notebooks and review records |
+
 ## Notebooks
 
 | Stage | File | Purpose |
 |---|---|---|
 | Data processing and retrieval | `Code/01_Data_Acquisition_EDA.ipynb`, `Code/02_Preprocessing/`, `Code/03_Embedding_Retrieval/` | Prepares the legal sections, builds the search index and evaluates retrieval |
-| Model comparison | `Code/04_LLM_RAG.ipynb` | Runs both models on the same 100 test questions and records the answers, citations, speed and memory usage |
+| Model comparison | `Code/04a_LLM_RAG.ipynb` | Runs both models on the same 100 test questions and records the answers, citations, speed and memory usage |
+| Baseline without RAG | `Code/04b_LLM_Baseline.ipynb` | Runs both models on the same 100 test questions without the retrieved law sections |
 | Live question answering | `Code/05_Live_RAG.ipynb` | Connects the search to both models and answers new questions through `ask()` |
 | Answer evaluation | `Code/06_Evaluation/06_Answer_Evaluation.ipynb`, `Code/06_Evaluation/09_Claude_Judge_Results.ipynb` | Scores the answers with automatic metrics, summarises the AI judge scores, and compares the results with the baseline |
 | Application | `Code/07_Application/10_helaws_App.ipynb` | Runs the HeLaws web application |
@@ -65,9 +75,15 @@ Never write the token inside a notebook or upload the token to GitHub.
 
 ## How to run
 
+To try the complete system, follow the Installation steps and go directly to **5. HeLaws application**. The other notebooks are only needed to reproduce the results.
+
 ### 1. Data processing and retrieval (optional)
 
-These notebooks are only needed to reproduce the corpus and the search index. Run them in this order:
+These notebooks are only needed to reproduce the corpus and the search index.
+
+The notebooks in `02_Preprocessing` and `03_Embedding_Retrieval` read from a folder named `HeLaws_Member1`. Before running, change `HeLaws_Member1` to `HeLaws` in the line that starts with `DATA =`.
+
+Run the notebooks in this order:
 
 | Notebook, inside `Code/` | Runtime | Input |
 |---|---|---|
@@ -83,7 +99,9 @@ Use the ZIP files provided. A newly created ZIP file may fail the file check, ev
 
 ### 2. Model comparison
 
-Notebook: `Code/04_LLM_RAG.ipynb`
+Notebook: `Code/04a_LLM_RAG.ipynb` (with RAG), then `Code/04b_LLM_Baseline.ipynb` (without RAG)
+
+Both notebooks are run in the same way:
 
 1. In Section 4, set `ACTIVE_MODEL` to `'qwen'` or `'sealion'`.
 2. Select **Runtime > Run all**.
@@ -96,6 +114,8 @@ Results are saved in `Results/05_LLM_Generation/`:
 | `qwen_predictions.csv`, `sealion_predictions.csv` | Answers and citation results for the 100 test questions |
 | `qwen_development.csv`, `sealion_development.csv` | Answers for the 12 development questions |
 | `computational_metrics.csv` | Speed and memory usage of both models |
+| `qwen_baseline.csv`, `sealion_baseline.csv` | Answers for the 100 test questions without RAG |
+| `baseline_computational_metrics.csv` | Speed and memory usage without RAG |
 
 ### 3. Live question answering
 
@@ -120,12 +140,11 @@ print(result['answer'])
 
 Notebooks: `Code/06_Evaluation/06_Answer_Evaluation.ipynb`, then `Code/06_Evaluation/09_Claude_Judge_Results.ipynb`
 
-These notebooks read files from two extra folders in Google Drive. Before running, copy these files:
+The answers are read from `Results/05_LLM_Generation/`. The AI judge scores must be copied into a folder named `Member3/Results/` inside `MyDrive/HeLaws/`. Create the folder if it does not exist.
 
 | Copy this file | Into this folder, inside `MyDrive/HeLaws/` |
 |---|---|
-| `Results/05_LLM_Generation/qwen_predictions.csv` | `Member2/` |
-| `Results/05_LLM_Generation/sealion_predictions.csv` | `Member2/` |
+| `Results/06_Answer_Evaluation/claude_judge_scores.csv` | `Member3/Results/` |
 | `Results/06_Answer_Evaluation/claude_judge_baseline_scores.csv` | `Member3/Results/` |
 
 1. Run `06_Answer_Evaluation.ipynb` first. A T4 GPU makes this notebook faster but is not required.
